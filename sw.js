@@ -1,10 +1,9 @@
-const CACHE_NAME = 'money-moves-shell-v1';
+const CACHE_NAME = 'money-moves-shell-v2';
 const APP_FILES = [
   './',
   './index.html',
   './styles.css',
   './app.js',
-  './october-2026.js',
   './manifest.webmanifest',
   './icon.svg',
   './icon-192.png',

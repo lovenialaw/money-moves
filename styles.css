@@ -47,3 +47,25 @@
 .install-button:hover{transform:translateY(-1px);box-shadow:2px 2px 0 var(--ink)}
 @media(max-width:480px){.topbar-right{gap:7px}.privacy{font-size:9px}.install-button{padding:7px 8px;font-size:9px}}
 .file-tools{display:flex;align-items:center;gap:12px}
+.ui-icon{display:block;width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.tab-icon{display:grid;place-items:center;width:22px;height:22px;font-size:0;line-height:1}
+.tab-icon .ui-icon{width:19px;height:19px}
+.inline-icon{display:inline-block;width:14px;height:14px;vertical-align:-3px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.mini-icon{font-size:0}
+.mini-icon .ui-icon{width:17px;height:17px}
+.metric-icon{font-size:0}
+.metric-icon .ui-icon{width:16px;height:16px}
+.transaction-icon .ui-icon{width:17px;height:17px}
+.day-entry .transaction-icon .ui-icon{width:15px;height:15px}
+.text-button .inline-icon{margin-left:3px}
+.balance-decoration{right:16px;bottom:14px;width:70px;height:70px;display:grid;place-items:center;border:1.5px solid #202321;border-radius:24px;background:#ffffff55;transform:rotate(7deg)}
+.balance-decoration .ui-icon{width:39px;height:39px;stroke-width:2.2}
+.art-disc{position:absolute;z-index:0;right:105px;top:5px;width:43px;height:43px;border:1.5px solid var(--ink);border-radius:50%;background:var(--lilac)}
+.art-circle{z-index:1}
+.upload-paper i{display:grid;place-items:center}
+.upload-paper i svg{width:15px;height:15px;fill:none;stroke:#3a826d;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.upload-arrow{font-size:0}
+.upload-arrow svg{width:20px;height:20px;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.icon-button.plain{font-size:0}
+.icon-button.plain svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+footer .footer-star{display:none}
