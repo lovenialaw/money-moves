@@ -39,4 +39,3 @@ Date,Description,Amount
 ```
 
 This version reads CSV/TXT; convert Excel statements to CSV before importing.
-
