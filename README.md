@@ -14,7 +14,7 @@ To move your current transactions to the installed app, choose **Backup** in the
 ## What it does
 
 - **Overview:** monthly money in, money out, balance, and spending by category.
-- **Bank statement:** import CSV/TXT and review categories before saving. October 2026 data is included only in the local workspace preview, not in the public PWA build.
+- **Bank statement:** import text-based PDF, CSV, or TXT and review categories before saving. PDF text is read in the browser on your device. Scanned image-only PDFs need to be exported as text or CSV first. October 2026 data is included only in the local workspace preview, not in the public PWA build.
 - **Calendar:** shows income and spending on each day, with the day’s transactions when selected.
 - **Imported files:** view each file’s transactions and remove the file with its imported entries.
 
@@ -38,4 +38,6 @@ Date,Description,Amount
 2026-11-05,Salary,32000
 ```
 
-This version reads CSV/TXT; convert Excel statements to CSV before importing.
+Text-based PDF statements, CSV, and TXT are supported. PDF parsing runs on your device; PDFs are not sent to an AI service or uploaded by the app. Scanned image-only PDFs need an OCR or text-based export before importing. Convert Excel statements to CSV before importing.
+
+PDF reading is powered by Mozilla PDF.js, distributed under the Apache License 2.0. See `vendor/pdfjs/LICENSE`.

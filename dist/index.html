@@ -54,7 +54,7 @@
 
       <section class="view" id="view-import" hidden>
         <div class="section-heading"><div><h2>Import statement</h2></div></div>
-        <div class="import-layout"><div class="card upload-card"><div class="upload-art"><div class="upload-paper"><span>RM</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10m3-7H9m6 4H9"/></svg></i><span class="paper-line"></span><span class="paper-line short"></span><span class="paper-line"></span></div><span class="upload-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></span></div><h3>Upload a bank statement</h3><p>CSV or TXT. Review categories before saving.</p><label class="button button-dark" for="statement-file">Choose file <svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></label><input type="file" id="statement-file" accept=".csv,.txt,text/csv,text/plain" hidden /><div class="supported">Saved on this device</div></div>
+        <div class="import-layout"><div class="card upload-card"><div class="upload-art"><div class="upload-paper"><span>RM</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10m3-7H9m6 4H9"/></svg></i><span class="paper-line"></span><span class="paper-line short"></span><span class="paper-line"></span></div><span class="upload-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></span></div><h3>Upload a bank statement</h3><p>PDF, CSV, or TXT. Review categories before saving.</p><label class="button button-dark" for="statement-file">Choose file <svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></label><input type="file" id="statement-file" accept=".pdf,.csv,.txt,application/pdf,text/csv,text/plain" hidden /><div class="supported">Read and saved on this device</div></div>
           <aside class="card import-help"><div class="panel-heading"><h3>Categories</h3><button class="text-button" id="new-category-button">+ New</button></div><div class="category-chip-list" id="category-chip-list"></div><div class="help-bottom">Add one, then assign it in review or in an imported file.</div></aside></div>
         <section class="file-library card"><div class="panel-heading"><h3>Imported files</h3><div class="file-tools"><button class="text-button" id="backup-data">Backup</button><button class="text-button" id="restore-data">Restore</button><input type="file" id="backup-file" accept=".json,application/json" hidden /></div></div><div id="uploaded-files-list"></div></section>
         <div class="review-area" id="review-area" hidden></div>
@@ -69,6 +69,12 @@
   </div>
   <dialog id="category-dialog" class="dialog"><form id="category-form"><div class="dialog-top"><div><div class="eyebrow">CUSTOM CATEGORY</div><h2>New category</h2></div><button type="button" class="icon-button plain" data-close-category aria-label="Close">×</button></div><label class="field-label">Name<input required name="name" maxlength="24" placeholder="e.g. Pets" /></label><div class="field-row"><button class="button button-light" type="button" data-close-category>Cancel</button><button class="button button-dark" type="submit">Create</button></div></form></dialog>
   <div class="toast" id="toast" role="status"></div>
+  <script>
+    window.pdfReaderReady = import('./pdf-parser.js').then(module => module.readPdfRows).catch(error => {
+      console.error('PDF reader could not be loaded.', error);
+      return null;
+    });
+  </script>
   <script src="app.js"></script>
   <script>
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {

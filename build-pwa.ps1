@@ -12,6 +12,7 @@ New-Item -ItemType Directory -Force -Path $dist | Out-Null
 
 $publicFiles = @(
   'index.html',
+  'pdf-parser.js',
   'styles.css',
   'app.js',
   'manifest.webmanifest',
@@ -24,6 +25,10 @@ $publicFiles = @(
 foreach ($file in $publicFiles) {
   Copy-Item -LiteralPath (Join-Path $root $file) -Destination (Join-Path $dist $file) -Force
 }
+
+$distVendor = Join-Path $dist 'vendor'
+New-Item -ItemType Directory -Force -Path $distVendor | Out-Null
+Copy-Item -LiteralPath (Join-Path $root 'vendor\pdfjs') -Destination (Join-Path $distVendor 'pdfjs') -Recurse -Force
 
 $distIndex = Join-Path $dist 'index.html'
 $html = Get-Content -LiteralPath $distIndex -Raw

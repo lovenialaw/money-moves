@@ -241,8 +241,17 @@
     fileInput.value = '';
   });
   async function handleStatementFile(file) {
-    if (!/\.(csv|txt)$/i.test(file.name)) { toast('Please choose a CSV or TXT file.'); return; }
-    try { const contents = await file.text(); pendingFileName = file.name; pendingImport = mapRows(parseCSV(contents.replace(/^\uFEFF/, ''))); renderReview(file.name); document.getElementById('review-area').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    if (!/\.(csv|txt|pdf)$/i.test(file.name)) { toast('Choose a PDF, CSV, or TXT statement.'); return; }
+    try {
+      pendingFileName = file.name;
+      if (/\.pdf$/i.test(file.name)) {
+        const readPdfRows = await window.pdfReaderReady;
+        if (!readPdfRows) throw new Error('The PDF reader could not load. Reopen the app while connected to the internet, then try again.');
+        pendingImport = mapRows(await readPdfRows(file));
+      }
+      else { const contents = await file.text(); pendingImport = mapRows(parseCSV(contents.replace(/^\uFEFF/, ''))); }
+      renderReview(file.name); document.getElementById('review-area').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
     catch (error) { toast(error.message || 'Could not read that file.'); }
   }
   let pendingImport = []; let pendingFileName = '';

@@ -1,13 +1,16 @@
-const CACHE_NAME = 'money-moves-shell-v3';
+const CACHE_NAME = 'money-moves-shell-v4';
 const APP_FILES = [
   './',
   './index.html',
+  './pdf-parser.js',
   './styles.css',
   './app.js',
   './manifest.webmanifest',
   './icon.svg',
   './icon-192.png',
-  './icon-512.png'
+  './icon-512.png',
+  './vendor/pdfjs/pdf.min.mjs',
+  './vendor/pdfjs/pdf.worker.min.mjs'
 ];
 
 self.addEventListener('install', event => {
