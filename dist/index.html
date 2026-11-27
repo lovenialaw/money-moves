@@ -34,9 +34,9 @@
       </section>
 
       <nav class="tabs" aria-label="Main navigation">
-        <button class="tab active" data-tab="overview"><span class="tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-8-8"/><path d="M20 4v8h-8M12 12l5-5"/></svg></span><span>Overview</span></button>
-        <button class="tab" data-tab="import"><span class="tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 15V3m-4 4 4-4 4 4M4 14v6h16v-6"/></svg></span><span>Import</span></button>
-        <button class="tab" data-tab="calendar"><span class="tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01M16 17h.01"/></svg></span><span>Calendar</span></button>
+        <button class="tab active" type="button" data-tab="overview" aria-pressed="true"><span class="tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-8-8"/><path d="M20 4v8h-8M12 12l5-5"/></svg></span><span>Overview</span></button>
+        <button class="tab" type="button" data-tab="import" aria-pressed="false"><span class="tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 15V3m-4 4 4-4 4 4M4 14v6h16v-6"/></svg></span><span>Import</span></button>
+        <button class="tab" type="button" data-tab="calendar" aria-pressed="false"><span class="tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01M16 17h.01"/></svg></span><span>Calendar</span></button>
       </nav>
 
       <section class="view active" id="view-overview">
@@ -52,7 +52,7 @@
         </div>
       </section>
 
-      <section class="view" id="view-import">
+      <section class="view" id="view-import" hidden>
         <div class="section-heading"><div><h2>Import statement</h2></div></div>
         <div class="import-layout"><div class="card upload-card"><div class="upload-art"><div class="upload-paper"><span>RM</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10m3-7H9m6 4H9"/></svg></i><span class="paper-line"></span><span class="paper-line short"></span><span class="paper-line"></span></div><span class="upload-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></span></div><h3>Upload a bank statement</h3><p>CSV or TXT. Review categories before saving.</p><label class="button button-dark" for="statement-file">Choose file <svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></label><input type="file" id="statement-file" accept=".csv,.txt,text/csv,text/plain" hidden /><div class="supported">Saved on this device</div></div>
           <aside class="card import-help"><div class="panel-heading"><h3>Categories</h3><button class="text-button" id="new-category-button">+ New</button></div><div class="category-chip-list" id="category-chip-list"></div><div class="help-bottom">Add one, then assign it in review or in an imported file.</div></aside></div>
@@ -60,7 +60,7 @@
         <div class="review-area" id="review-area" hidden></div>
       </section>
 
-      <section class="view" id="view-calendar">
+      <section class="view" id="view-calendar" hidden>
         <div class="section-heading"><div><h2>Calendar</h2></div><label class="month-select"><span class="sr-only">Choose month</span><input type="month" id="calendar-month" /></label></div>
         <div class="calendar-layout"><article class="card calendar-card"><div class="calendar-top"><button class="icon-button plain" id="prev-month" aria-label="Previous month"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><h3 id="calendar-title"></h3><button class="icon-button plain" id="next-month" aria-label="Next month"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></div><div class="calendar-weekdays"><span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span><span>SAT</span><span>SUN</span></div><div class="calendar-days" id="calendar-days"></div><div class="calendar-legend"><span><i class="legend-in"></i> Money in</span><span><i class="legend-out"></i> Money out</span></div></article><aside class="card day-card" id="day-detail"></aside></div>
       </section>
