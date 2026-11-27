@@ -1,277 +1,370 @@
-YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éí×^¹İ:-jZ.¶›­–)Ş³R‚‚’Óâ°¢6öç7B5Dõ$Uô´U’ÒvÖöæW’ÖÖ÷fW2×cs°¢6öç7B6FVv÷&–W2Ò°¢²–C¢vfööBrÂæÖS¢tfööBrÂ6öÆ÷#¢r3†VC†#‚rÂ–6öã¢vfööBrÒÀ¢²–C¢wG&ç7÷'BrÂæÖS¢uG&ç7÷'BrÂ6öÆ÷#¢r6crÂ–6öã¢wG&ç7÷'BrÒÀ¢²–C¢v6FVÖ–2rÂæÖS¢t6FVÖ–2rÂ6öÆ÷#¢r6cF6#srÂ–6öã¢v6FVÖ–2rÒÀ¢²–C¢wG&ç6fW"rÂæÖS¢uG&ç6fW"rÂ6öÆ÷#¢r6c6“RrÂ–6öã¢wG&ç6fW"rÒÀ¢²–C¢wF÷V6†ævòrÂæÖS¢%F÷V6‚vâvò"Â6öÆ÷#¢r3†V3VS’rÂ–6öã¢v6&BrÒÀ¢²–C¢v÷F†W"rÂæÖS¢t÷F†W"rÂ6öÆ÷#¢r63†3†&brÂ–6öã¢wFrrÒÀ¢Ó°¢6öç7B6FVv÷'”6öÆ÷'2Ò²r636Fc2rÂr6c6#FRrÂr3“–F3rÂr6c6C#vRrÂr3“3†VRrÂr6Sf–32rÂr6#v6“uÓ°¢6öç7BÖW&6†çE6VVG2Ò°¢fööC¢²w7F&'V6·2rÂv6ÖrÂvÆ÷V—6rÂv6fRrÂv6öffVRrÂw&W7FW&çBrÂvÖ6FöæÆBrÂvÖ6FöæÆG2rÂv¶f2rÂw7V'v’rÂwV&W&VG2rÂvfööGæFrÂvFVÆ—fW&öòrÂvfööBÖ'BrÂsrÖVÆWfVârÂsrVÆWfVârÂssrÂvfÖ–Ç–Ö'BrÂvRÖÖ'BrÂvVÖ'BrÂwFò&–ârÂ~›Èîk;‹rÂ~›ª^y[nX¹ârÂ~i‰ş[{NXX²rÂ~‹zşi‰>ˆèârÂ~XZZënšIrÂ~XZZëbrÂ~XZˆòrÂ~šI[»2rÂ~[şY2rÂ~Këşy[brÂ~š;.ii’rÂ~Y)nYZrÂ~izšIrÂ~x¾˜Ø²rÂ~ZIÎ[ˆ"uÒÀ¢G&ç7÷'C¢²wV&W"rÂvw&"rÂvw&'’rÂwF†’rÂw–÷†’rÂsSScƒ‚rÂvÖWG&òrÂv×'BrÂv'W2rÂw&–Çv’rÂw&–B&–ÂrÂwF‡7"rÂwG&–ârÂ~KªN˜	¢rÂ~hÛ~˜²rÂ~Xû™RrÂ~š¹™RrÂ~XÎ‹¸¢rÂ~Xªk+’uÒÀ¢6FVÖ–3¢²vwV×&öBrÂvÖ–öÖF‚rÂv÷†'&–FvRrÂv6Òæ2çV²rÂv6Ö'&–FvRrÂvW†ÒrÂvW†Ò6VçG&RrÂwWW&–·6ârÂw67&–&BrÂvÖF‚6×rÂ~ZÛ‹+²rÂ~ˆ>ŠšbuÒÀ¢G&ç6fW#¢²vGV—Fæ÷r"rÂw"–ÖVçBrÂv&æ²G&ç6fW"rÂwvVV¶Ç’ÆÆ÷væ6RuÒÀ¢F÷V6†ævó¢²wF÷V6‚âvòrÂwF÷V6†ævòrÂwFærG&ç6fW"uÒÀ¢Ó°¢6öç7B–6öç2Ò²fööC¢vfööBrÂG&ç7÷'C¢wG&ç7÷'BrÂ6FVÖ–3¢v6FVÖ–2rÂG&ç6fW#¢wG&ç6fW"rÂF÷V6†ævó¢v6&BrÂ÷F†W#¢wFrrÓ°¢6öç7B–6öåF‡2Ò°¢fööC¢sÇF‚CÒ$Ór7cvÓBÓwctÓrvƒFÒÓ"7cÓr62Ó""Ó2BÓ2vƒ6ÓÓwc‚"óârÀ¢G&ç7÷'C¢sÇF‚CÒ$ÓRucv"""Ó&ƒ"""'cÓR&ƒDÓ‚wc&Ó‚Ó'c$Ó‚†‚ãÓb†‚ãÓ‚V‚ãÓbV‚ã"óãÇF‚CÒ$Ó‚VÃÓ&ƒfÃ""óârÀ¢6FVÖ–3¢sÇF‚CÒ$ÓBRãT"ãR"ãRbãR4ƒ#cdƒbãT"ãR"ãRB#¢"óãÇF‚CÒ$ÓBRãWc4"ãR"ãRbãRdƒ#Ó‚vƒ†ÒÓ‚6ƒ‚"óârÀ¢G&ç6fW#¢sÇF‚CÒ$ÓB†ƒVÒÓBÓBBBÓBDÓ#dƒVÓBÓBÓBBBB"óârÀ¢6&C¢sÇ&V7BƒÒ#2"“Ò#R"v–GFƒÒ#‚"†V–v‡CÒ#B"'ƒÒ#""óãÇF‚CÒ$Ó2ƒ†ÒÓRVƒ""óârÀ¢Fs¢sÇF‚CÒ$Ó#22#BcFƒw¢"óãÆ6—&6ÆR7ƒÒ#‚"7“Ò#‚"#Ò#"óârÀ¢Ó°¢6öç7B7ft–6öâÒæÖRÓâÇ7fr6Æ73Ò'V’Ö–6öâ"f–Wt&÷ƒÒ##B#B"&–Ö†–FFVãÒ'G'VR#âG¶–6öåF‡5¶æÖUÒÇÂ–6öåF‡2çFwÓÂ÷7fsæ°¢6öç7BÖöæW’ÒfÇVRÓâ°¢6öç7B6VçG2ÒÖF‚ç&÷VæB„ÖF‚æ'2„çVÖ&W"‡fÇVR’ÇÂ’¢“°¢&WGW&â$ÒG²„ÖF‚æfÆö÷"†6VçG2ò’’çFôÆö6ÆU7G&–ær‚vVâÔÕ’r—ÒâGµ7G&–ær†6VçG2R’çE7F'Bƒ"Âsr—Ö°¢Ó°¢6öç7BW62ÒfÇVRÓâ7G&–ær‡fÇVRóòrr’ç&WÆ6R‚õ²cÃâ"uÒörÂ2Óâ‡²rbs¢rf×²rÂsÂs¢rfÇC²rÂsâs¢rfwC²rÂr"s¢rgV÷C²rÂ"r#¢rb33“²rÒ•¶5Ò“°¢6öç7Bæ÷rÒæWrFFR‚“°¢6öç7BÖöçF„¶W’ÒBÓâG¶BævWDgVÆÅ–V"‚—ÒÒGµ7G&–ær†BævWDÖöçF‚‚’²’çE7F'Bƒ"Âsr—Ö°¢6öç7BFöF”•4òÒ‚’ÓâG¶æ÷rævWDgVÆÅ–V"‚—ÒÒGµ7G&–ær†æ÷rævWDÖöçF‚‚’²’çE7F'Bƒ"Âsr—ÒÒGµ7G&–ær†æ÷rævWDFFR‚’’çE7F'Bƒ"Âsr—Ö°¢6öç7BFVfVÇE7FFRÒ‚’Óâ‡²G&ç67F–öç3¢µÒÂÖW&6†çE'VÆW3¢·ÒÒ“°¢ÆWB7FFS°¢G'’²7FFRÒ¥4ôâç'6R†Æö6Å7F÷&vRævWD—FVÒ…5Dõ$Uô´U’’’ÇÂFVfVÇE7FFR‚“²Ò6F6‚²7FFRÒFVfVÇE7FFR‚“²Ğ¢–b‚'&’æ—4'&’‡7FFRçG&ç67F–öç2’’7FFRçG&ç67F–öç2ÒµÓ°¢–b‚7FFRæÖW&6†çE'VÆW2ÇÂG—Vöb7FFRæÖW&6†çE'VÆW2ÓÒvö&¦V7Br’7FFRæÖW&6†çE'VÆW2Ò·Ó°¢–b‚'&’æ—4'&’‡7FFRæ7W7FöÔ6FVv÷&–W2’’7FFRæ7W7FöÔ6FVv÷&–W2ÒµÓ°¢7FFRæ7W7FöÔ6FVv÷&–W2æf÷$V6‚‚†7W7FöÒÂ–æFW‚’Óâ°¢–b‚7W7FöÒÇÂG—Vöb7W7FöÒæ–BÓÒw7G&–ærrÇÂG—Vöb7W7FöÒææÖRÓÒw7G&–ærrÇÂ6FVv÷&–W2ç6öÖR†2Óâ2æ–BÓÓÒ7W7FöÒæ–B’’&WGW&ã°¢6FVv÷&–W2çW6‚‡²–C¢7W7FöÒæ–BÂæÖS¢7W7FöÒææÖRÂ6öÆ÷#¢7W7FöÒæ6öÆ÷"ÇÂ6FVv÷'”6öÆ÷'5¶–æFW‚R6FVv÷'”6öÆ÷'2æÆVæwF…ÒÂ–6öã¢wFrrÒ“°¢Ò“°¢–b‚'&’æ—4'&’‡7FFRæf–ÆW2’’7FFRæf–ÆW2ÒµÓ°¢–b‚'&’æ—4'&’‡7FFRç&VÖ÷fVE6÷W&6W2’’7FFRç&VÖ÷fVE6÷W&6W2ÒµÓ°¢6öç7B6fRÒ‚’ÓâÆö6Å7F÷&vRç6WD—FVÒ…5Dõ$Uô´U’Â¥4ôâç7G&–æv–g’‡7FFR’“°¢–b‚'&’æ—4'&’‡7FFRæ–×÷'FVE6÷W&6W2’’7FFRæ–×÷'FVE6÷W&6W2ÒµÓ°¢6öç7Bö7Fö&W%7FFVÖVçBÒv–æF÷räÔôäU•ôÔõdU5õ5DDTÔTåEôô5Eó##bÇÂµÓ°¢6öç7Bö7Fö&W%6÷W&6RÒv&æ²Ö×VÖÆBÓ##bÓs°¢–b†ö7Fö&W%7FFVÖVçBæÆVæwF‚bb7FFRæ–×÷'FVE6÷W&6W2æ–æ6ÇVFW2†ö7Fö&W%6÷W&6R’bb7FFRç&VÖ÷fVE6÷W&6W2æ–æ6ÇVFW2†ö7Fö&W%6÷W&6R’’°¢7FFRçG&ç67F–öç2çW6‚‚ââæö7Fö&W%7FFVÖVçBæÖ‡BÓâ‡²ââçBÂ–C¢ö7BÓ##bÒG·Bç6÷W&6U&÷wÖÒ’’“°¢7FFRæ–×÷'FVE6÷W&6W2çW6‚†ö7Fö&W%6÷W&6R“°¢Ğ¢–b†ö7Fö&W%7FFVÖVçBæÆVæwF‚bb7FFRç&VÖ÷fVE6÷W&6W2æ–æ6ÇVFW2†ö7Fö&W%6÷W&6R’bb7FFRæf–ÆW2ç6öÖR†f–ÆRÓâf–ÆRæ–BÓÓÒö7Fö&W%6÷W&6R’’°¢7FFRæf–ÆW2çW6‚‡²–C¢ö7Fö&W%6÷W&6RÂ6÷W&6S¢ö7Fö&W%6÷W&6RÂæÖS¢sCS“Ss#•ó##cçFbrÂ¶–æC¢uDbrÂW&–öC¢tö7Fö&W"##brÂ–×÷'FVDC¢FFRææ÷r‚’ÂG&ç67F–öä6÷VçC¢7FFRçG&ç67F–öç2æf–ÇFW"‡BÓâBç6÷W&6RÓÓÒö7Fö&W%6÷W&6R’æÆVæwF‚Ò“°¢6fR‚“°¢Ğ¢6öç7B6BÒ–BÓâ6FVv÷&–W2æf–æB†2Óâ2æ–BÓÓÒ–B’ÇÂ6FVv÷&–W5¶6FVv÷&–W2æÆVæwF‚ÒÓ°¢6öç7B6FVv÷'”–6öâÒ–BÓâ7ft–6öâ†–6öç5¶–EÒÇÂ6B†–B’æ–6öâÇÂwFrr“°¢6öç7B'”ÖöçF‚Ò¶W’Óâ7FFRçG&ç67F–öç2æf–ÇFW"‡BÓâBæFFRç7F'G5v—F‚†¶W’’“°¢6öç7B7VÔÖ÷VçBÒÆ—7BÓâÆ—7Bç&VGV6R‚‡7VÒÂB’Óâ7VÒ²ÖF‚ç&÷VæB„çVÖ&W"‡BæÖ÷VçB’¢’Â’ò°¢6öç7BG…6÷'BÒÆ—7BÓâ²ââæÆ—7EÒç6÷'B‚†Â"’Óâ"æFFRæÆö6ÆT6ö×&R†æFFR’ÇÂ†"æ7&VFVDBÇÂ"ç6÷W&6U&÷rÇÂ’Ò†æ7&VFVDBÇÂç6÷W&6U&÷rÇÂ’“°¢6öç7BFö7BÒÖW76vRÓâ²6öç7BVÂÒFö7VÖVçBævWDVÆVÖVçD'”–B‚wFö7Br“²VÂçFW‡D6öçFVçBÒÖW76vS²VÂæ6Æ74Æ—7BæFB‚w6†÷rr“²6ÆV%F–ÖV÷WB‡Fö7BçF–ÖW"“²Fö7BçF–ÖW"Ò6WEF–ÖV÷WB‚‚’ÓâVÂæ6Æ74Æ—7Bç&VÖ÷fR‚w6†÷rr’Â#C“²Ó° ¢6öç7B÷fW'f–WtÖöçF‚ÒFö7VÖVçBævWDVÆVÖVçD'”–B‚v÷fW'f–WrÖÖöçF‚r“°¢6öç7B6ÆVæF$ÖöçF‚ÒFö7VÖVçBævWDVÆVÖVçD'”–B‚v6ÆVæF"ÖÖöçF‚r“°¢6öç7BÆFW7DÖöçF‚Ò7FFRçG&ç67F–öç2æÖ‡BÓâBæFFRç6Æ–6RƒÂr’’ç6÷'B‚’æB‚Ó’ÇÂÖöçF„¶W’†æ÷r“°¢÷fW'f–WtÖöçF‚çfÇVRÒÆFW7DÖöçFƒ²6ÆVæF$ÖöçF‚çfÇVRÒÆFW7DÖöçFƒ°¢6öç7BÖ¶T6FVv÷'”÷F–öç2Ò6VÆV7FVBÓâ6FVv÷&–W2æÖ†2ÓâÆ÷F–öâfÇVSÒ"G¶W62†2æ–B—Ò"G·6VÆV7FVBÓÓÒ2æ–Bòw6VÆV7FVBr¢rwÓâG¶W62†2ææÖR—ÓÂö÷F–öãæ’æ¦ö–â‚rr“° ¢gVæ7F–öâ6WEF"†æÖR’°¢6öç7B6VÆV7FVEf–WrÒFö7VÖVçBævWDVÆVÖVçD'”–B†f–WrÒG¶æÖWÖ“°¢6öç7B6VÆV7FVD'WGFöâÒFö7VÖVçBçVW'•6VÆV7F÷"†çF%¶FF×F#Ò"G¶æÖWÒ%Ö“°¢–b‚6VÆV7FVEf–WrÇÂ6VÆV7FVD'WGFöâ’&WGW&ã°¢Fö7VÖVçBçVW'•6VÆV7F÷$ÆÂ‚rçF"r’æf÷$V6‚†'WGFöâÓâ°¢6öç7B6VÆV7FVBÒ'WGFöâÓÓÒ6VÆV7FVD'WGFöã°¢'WGFöâæ6Æ74Æ—7BçFövvÆR‚v7F—fRrÂ6VÆV7FVB“°¢'WGFöâç6WDGG&–'WFR‚v&–×&W76VBrÂ7G&–ær‡6VÆV7FVB’“°¢Ò“°¢Fö7VÖVçBçVW'•6VÆV7F÷$ÆÂ‚rçf–Wrr’æf÷$V6‚‡f–WrÓâ°¢6öç7B6VÆV7FVBÒf–WrÓÓÒ6VÆV7FVEf–Ws°¢f–Wræ6Æ74Æ—7BçFövvÆR‚v7F—fRrÂ6VÆV7FVB“°¢f–Wræ†–FFVâÒ6VÆV7FVC°¢Ò“°¢–b†æÖRÓÓÒv6ÆVæF"r’&VæFW$6ÆVæF"‚“°¢–b†æÖRÓÓÒv–×÷'Br’²&VæFW$f–ÆW2‚“²&VæFW$6FVv÷'”6†—2‚“²Ğ¢v–æF÷rç67&öÆÅFò‡²F÷¢Â&V†f–÷#¢w6Öö÷F‚rÒ“°¢Ğ¢Fö7VÖVçBçVW'•6VÆV7F÷"‚rçF'2r’æFDWfVçDÆ—7FVæW"‚v6Æ–6²rÂWfVçBÓâ°¢6öç7B'WGFöâÒWfVçBçF&vWBæ6Æ÷6W7B‚rçF%¶FF×F%Òr“°¢–b‚'WGFöâÇÂWfVçBæ7W'&VçEF&vWBæ6öçF–ç2†'WGFöâ’’&WGW&ã°¢WfVçBç&WfVçDFVfVÇB‚“°¢6WEF"†'WGFöâæFF6WBçF"“°¢Ò“°¢Fö7VÖVçBçVW'•6VÆV7F÷$ÆÂ‚u¶FFÖ÷Vâ×F%Òr’æf÷$V6‚†'WGFöâÓâ'WGFöâæFDWfVçDÆ—7FVæW"‚v6Æ–6²rÂ‚’Óâ6WEF"†'WGFöâæFF6WBæ÷VåF"’’“° ¢gVæ7F–öâ&VæFW$÷fW'f–Wr‚’°¢6öç7B¶W’Ò÷fW'f–WtÖöçF‚çfÇVRÇÂÖöçF„¶W’†æ÷r“²6öç7BÆ—7BÒ'”ÖöçF‚†¶W’“°¢6öç7B–æ6öÖRÒ7VÔÖ÷VçB†Æ—7Bæf–ÇFW"‡BÓâBçG—RÓÓÒv–æ6öÖRr’“°¢6öç7B7VçBÒ7VÔÖ÷VçB†Æ—7Bæf–ÇFW"‡BÓâBçG—RÓÓÒvW‡Vç6Rr’“°¢Fö7VÖVçBævWDVÆVÖVçD'”–B‚væWBÖ&Ææ6Rr’çFW‡D6öçFVçBÒG¶–æ6öÖRÒ7VçBÂò~(‰"r¢rwÒG¶ÖöæW’†–æ6öÖRÒ7VçB—Ö°¢Fö7VÖVçBævWDVÆVÖVçD'”–B‚v–æ6öÖR×F÷FÂr’çFW‡D6öçFVçBÒÖöæW’†–æ6öÖR“°¢Fö7VÖVçBævWDVÆVÖVçD'”–B‚w7VæB×F÷FÂr’çFW‡D6öçFVçBÒÖöæW’‡7VçB“°¢6öç7BÆ&VÄFFRÒæWrFFR†G¶¶W—ÒÓC#££“°¢Fö7VÖVçBævWDVÆVÖVçD'”–B‚v6FVv÷'’ÖÖöçF‚ÖÆ&VÂr’çFW‡D6öçFVçBÒÆ&VÄFFRçFôÆö6ÆTFFU7G&–ær‚vVâÕU2rÂ²ÖöçFƒ¢w6†÷'BrÂ–V#¢vçVÖW&–2rÒ’çFõWW$66R‚“°¢Fö7VÖVçBævWDVÆVÖVçD'”–B‚vFöçWB×F÷FÂr’çFW‡D6öçFVçBÒÖöæW’‡7VçB“°¢6öç7BW‡Vç6W2ÒÆ—7Bæf–ÇFW"‡BÓâBçG—RÓÓÒvW‡Vç6Rr“°¢6öç7B6VçG4'”6FVv÷'’ÒæWrÖ‚“²W‡Vç6W2æf÷$V6‚‡BÓâ6VçG4'”6FVv÷'’ç6WB‡Bæ6FVv÷'’Â†6VçG4'”6FVv÷'’ævWB‡Bæ6FVv÷'’’ÇÂ’²ÖF‚ç&÷VæB„çVÖ&W"‡BæÖ÷VçB’¢’’“°¢6öç7B7V×2ÒæWrÖ…²ââæ6VçG4'”6FVv÷'’æVçG&–W2‚•ÒæÖ‚…¶–BÂ6VçG5Ò’Óâ¶–BÂ6VçG2òÒ’“°¢6öç7B&æ¶VBÒ²ââç7V×2æVçG&–W2‚•Òç6÷'B‚†Â"’Óâ%³ÒÒ³Ò“°¢ÆWBævÆRÒ°¢6öç7B6VvÖVçG2Ò&æ¶VBæÖ‚…¶–BÂÖ÷VçEÒ’Óâ²6öç7B7F'BÒævÆS²ævÆR³Ò7VçBòÖ÷VçBò7VçB¢3c¢²&WGW&âG¶6B†–B’æ6öÆ÷'ÒG·7F'GÖFVrG¶ævÆWÖFVv²Ò“°¢Fö7VÖVçBævWDVÆVÖVçD'”–B‚vFöçWBr’ç7G–ÆRæ&6¶w&÷VæBÒ6VvÖVçG2æÆVæwF‚ò6öæ–2Öw&F–VçB‚G·6VvÖVçG2æ¦ö–â‚rÂr—Ò–¢v6öæ–2Öw&F–VçB‚6VS–S"R’s°¢Fö7VÖVçBævWDVÆVÖVçD'”–B‚v6FVv÷'’ÖÆ—7Br’æ–ææW$…DÔÂÒ&æ¶VBæÆVæwF‚ò&æ¶VBç6Æ–6RƒÂb’æÖ‚…¶–BÂÖ÷VçEÒ’ÓâÆF—b6Æ73Ò&6FVv÷'’×&÷r#ãÆ’6Æ73Ò&6FVv÷'’ÖF÷B"7G–ÆSÒ&&6¶w&÷VæC¢G¶6B†–B’æ6öÆ÷'Ò#ãÂö“ãÇ7â6Æ73Ò&6FVv÷'’ÖæÖR#âG¶W62†6B†–B’ææÖR—ÓÂ÷7ããÇ7â6Æ73Ò&6FVv÷'’ÖÖ÷VçB#âG¶ÖöæW’†Ö÷VçB—ÓÂ÷7ããÂöF—cæ’æ¦ö–â‚rr’¢sÆF—b6Æ73Ò&6FVv÷'’ÖV×G’#äæòW‡Vç6W2F†—2ÖöçF‚ãÂöF—câs°¢6öç7B&V6VçBÒG…6÷'B†Æ—7B’ç6Æ–6RƒÂB“°¢Fö7VÖVçBævWDVÆVÖVçD'”–B‚w&V6VçBÖÆ—7Br’æ–ææW$…DÔÂÒ&V6VçBæÆVæwF‚ò&V6VçBæÖ‡&VæFW%&V6VçB’æ¦ö–â‚rr’¢sÆF—b6Æ73Ò&6FVv÷'’ÖV×G’"7G–ÆSÒ'FF–æs£#G‚#äæòG&ç67F–öç2F†—2ÖöçF‚ãÆ'#ãÆ'WGFöâ6Æ73Ò'FW‡BÖ'WGFöâ"FFÖ÷Vâ×F#Ò&–×÷'B#ä–×÷'B7FFVÖVçBÇ7fr6Æ73Ò&–æÆ–æRÖ–6öâ"f–Wt&÷ƒÒ##B#B"&–Ö†–FFVãÒ'G'VR#ãÇF‚CÒ$ÓrrrtÓ‚vƒ—c’"óãÂ÷7fsãÂö'WGFöããÂöF—câs°¢Fö7VÖVçBçVW'•6VÆV7F÷$ÆÂ‚r7&V6VçBÖÆ—7B¶FFÖ÷Vâ×F%Òr’æf÷$V6‚†'WGFöâÓâ'WGFöâæFDWfVçDÆ—7FVæW"‚v6Æ–6²rÂ‚’Óâ6WEF"†'WGFöâæFF6WBæ÷VåF"’’“°¢Ğ¢gVæ7F–öâ&VæFW%&V6VçB‡B’°¢&WGW&âÆF—b6Æ73Ò'&V6VçBÖ—FVÒ#ãÇ7â6Æ73Ò'G&ç67F–öâÖ–6öâ"7G–ÆSÒ&&6¶w&÷VæC¢G¶6B‡Bæ6FVv÷'’’æ6öÆ÷'Ò#âG¶6FVv÷'”–6öâ‡Bæ6FVv÷'’—ÓÂ÷7ããÆF—b6Æ73Ò'G&ç67F–öâÖÖ–â#ãÆ#âG¶W62‡BæFW67&—F–öâ—ÓÂö#ãÇ7ãâG¶æWrFFR†G·BæFFWÕC#££’çFôÆö6ÆTFFU7G&–ær‚vVâÕU2rÂ²ÖöçFƒ¢w6†÷'BrÂF“¢vçVÖW&–2rÒ—Ò+rG¶W62†6B‡Bæ6FVv÷'’’ææÖR—ÓÂ÷7ããÂöF—cãÇ7â6Æ73Ò'G&ç67F–öâÖÖ÷VçBG·BçG—RÓÓÒv–æ6öÖRròv–æ6öÖRr¢rwÒ#âG·BçG—RÓÓÒv–æ6öÖRròr²r¢~(‰"wÒG¶ÖöæW’‡BæÖ÷VçB—ÓÂ÷7ããÂöF—cæ°¢Ğ¢÷fW'f–WtÖöçF‚æFDWfVçDÆ—7FVæW"‚v6†ævRrÂ&VæFW$÷fW'f–Wr“° ¢ÆWB6VÆV7FVDF’ÒG¶6ÆVæF$ÖöçF‚çfÇVWÒÓ°¢gVæ7F–öâ&VæFW$6ÆVæF"‚’°¢6öç7B¶W’Ò6ÆVæF$ÖöçF‚çfÇVRÇÂÖöçF„¶W’†æ÷r“²6öç7B·–V"ÂÖöçF…ÒÒ¶W’ç7Æ—B‚rÒr’æÖ„çVÖ&W"“°¢6öç7Bf—'7BÒæWrFFR‡–V"ÂÖöçF‚ÒÂ“²6öç7Böfg6WBÒ†f—'7BævWDF’‚’²b’Rs°¢6öç7BF—4–âÒæWrFFR‡–V"ÂÖöçF‚Â’ævWDFFR‚“²6öç7B&WdF—2ÒæWrFFR‡–V"ÂÖöçF‚ÒÂ’ævWDFFR‚“°¢Fö7VÖVçBævWDVÆVÖVçD'”–B‚v6ÆVæF"×F—FÆRr’çFW‡D6öçFVçBÒf—'7BçFôÆö6ÆTFFU7G&–ær‚vVâÕU2rÂ²ÖöçFƒ¢vÆöærrÂ–V#¢vçVÖW&–2rÒ“°¢6öç7BÖöçF…G&ç67F–öç2Ò'”ÖöçF‚†¶W’“²6öç7BF–Ç’ÒæWrÖ‚“²ÖöçF…G&ç67F–öç2æf÷$V6‚‡BÓâ²6öç7Bw&÷WÒF–Ç’ævWB‡BæFFR’ÇÂ²–æ6öÖS¢ÂW‡Vç6S¢Ó²w&÷W·BçG—UÒ³ÒÖF‚ç&÷VæB„çVÖ&W"‡BæÖ÷VçB’¢’ò²F–Ç’ç6WB‡BæFFRÂw&÷W“²Ò“°¢ÆWB6VÆÇ2Òrs°¢f÷"†ÆWB–æFW‚Ò²–æFW‚ÂC#²–æFW‚²²’°¢ÆWBF’ÂFFRÂ÷F†W"ÒfÇ6S°¢–b†–æFW‚Âöfg6WB’²F’Ò&WdF—2Òöfg6WB²–æFW‚²²FFRÒæWrFFR‡–V"ÂÖöçF‚Ò"ÂF’“²÷F†W"ÒG'VS²Ğ¢VÇ6R–b†–æFW‚ãÒöfg6WB²F—4–â’²F’Ò–æFW‚Òöfg6WBÒF—4–â²²FFRÒæWrFFR‡–V"ÂÖöçF‚ÂF’“²÷F†W"ÒG'VS²Ğ¢VÇ6R²F’Ò–æFW‚Òöfg6WB²²FFRÒæWrFFR‡–V"ÂÖöçF‚ÒÂF’“²Ğ¢6öç7BFFT¶W’ÒG¶FFRævWDgVÆÅ–V"‚—ÒÒGµ7G&–ær†FFRævWDÖöçF‚‚’²’çE7F'Bƒ"Âsr—ÒÒGµ7G&–ær†FFRævWDFFR‚’’çE7F'Bƒ"Âsr—Ö°¢6öç7BF÷FÇ2ÒF–Ç’ævWB†FFT¶W’“²6öç7B†4–âÒF÷FÇ3òæ–æ6öÖRâÂ†4÷WBÒF÷FÇ3òæW‡Vç6Râ°¢6öç7BF”Ö÷VçBÒfÇVRÓâÖF‚æ'2„çVÖ&W"‡fÇVR’ÇÂ’çFôÆö6ÆU7G&–ær‚vVâÔÕ’rÂ²Ö–æ–×VÔg&7F–öäF–v—G3¢"ÂÖ†–×VÔg&7F–öäF–v—G3¢"Ò“°¢6öç7BÖ÷VçG2ÒF÷FÇ2òG¶†4–âòÇ7â6Æ73Ò&F’ÖÖ÷VçB–æ6öÖR#â²G¶F”Ö÷VçB‡F÷FÇ2æ–æ6öÖR—ÓÂ÷7ãæ¢rwÒG¶†4÷WBòÇ7â6Æ73Ò&F’ÖÖ÷VçBW‡Vç6R#î(‰"G¶F”Ö÷VçB‡F÷FÇ2æW‡Vç6R—ÓÂ÷7ãæ¢rwÖ¢rs°¢6VÆÇ2³ÒÆ'WGFöâ6Æ73Ò&F’Ö6VÆÂG¶÷F†W"òv÷F†W"ÖÖöçF‚r¢rwÒG¶FFT¶W’ÓÓÒ6VÆV7FVDF’òw6VÆV7FVBr¢rwÒG¶FFT¶W’ÓÓÒFöF”•4ò‚’òwFöF’r¢rwÒ"FFÖFFSÒ"G¶FFT¶W—Ò"&–ÖÆ&VÃÒ"G¶FFRçFôÆö6ÆTFFU7G&–ær‚vVâÕU2rÂ²ÖöçFƒ¢vÆöærrÂF“¢vçVÖW&–2rÂ–V#¢vçVÖW&–2rÒ—ÒG·F÷FÇ2òÂÖöæW’–âG¶ÖöæW’‡F÷FÇ2æ–æ6öÖR—ÒÂÖöæW’÷WBG¶ÖöæW’‡F÷FÇ2æW‡Vç6R—Ö¢rwÒ#ãÇ7â6Æ73Ò&F’ÖçVÖ&W"#âG¶F—ÓÂ÷7ãâG¶Ö÷VçG7ÓÂö'WGFöãæ°¢Ğ¢Fö7VÖVçBævWDVÆVÖVçD'”–B‚v6ÆVæF"ÖF—2r’æ–ææW$…DÔÂÒ6VÆÇ3°¢Fö7VÖVçBçVW'•6VÆV7F÷$ÆÂ‚ræF’Ö6VÆÂr’æf÷$V6‚†'WGFöâÓâ'WGFöâæFDWfVçDÆ—7FVæW"‚v6Æ–6²rÂ‚’Óâ²6VÆV7FVDF’Ò'WGFöâæFF6WBæFFS²–b‡6VÆV7FVDF’ç6Æ–6RƒÂr’ÓÒ6ÆVæF$ÖöçF‚çfÇVR’6ÆVæF$ÖöçF‚çfÇVRÒ6VÆV7FVDF’ç6Æ–6RƒÂr“²&VæFW$6ÆVæF"‚“²Ò’“°¢&VæFW$F”FWF–Â‡6VÆV7FVDF’“°¢Ğ¢gVæ7F–öâ&VæFW$F”FWF–Â†FFT¶W’’°¢6öç7BÆ—7BÒG…6÷'B‡7FFRçG&ç67F–öç2æf–ÇFW"‡BÓâBæFFRÓÓÒFFT¶W’’“°¢6öç7B–åF÷FÂÒ7VÔÖ÷VçB†Æ—7Bæf–ÇFW"‡BÓâBçG—RÓÓÒv–æ6öÖRr’“°¢6öç7B÷WEF÷FÂÒ7VÔÖ÷VçB†Æ—7Bæf–ÇFW"‡BÓâBçG—RÓÓÒvW‡Vç6Rr’“°¢6öç7BFFRÒæWrFFR†G¶FFT¶W—ÕC#££“°¢6öç7B&÷‚ÒFö7VÖVçBævWDVÆVÖVçD'”–B‚vF’ÖFWF–Âr“²&÷‚æ6Æ74Æ—7BçFövvÆR‚vV×G’ÖF’rÂÆ—7BæÆVæwF‚“°¢&÷‚æ–ææW$…DÔÂÒÇ7â6Æ73Ò&F’Ö¶–6¶W"#âG¶FFT¶W’ÓÓÒFöF”•4ò‚’òuDôD’+rr¢rwÒG¶FFRçFôÆö6ÆTFFU7G&–ær‚vVâÕU2rÂ²vVV¶F“¢vÆöærrÒ’çFõWW$66R‚—ÓÂ÷7ããÆƒ3âG¶FFRçFôÆö6ÆTFFU7G&–ær‚vVâÕU2rÂ²ÖöçFƒ¢vÆöærrÂF“¢vçVÖW&–2rÒ—ÓÂöƒ3ãÆF—b6Æ73Ò&F’×F÷FÂÖw&–B#ãÆF—b6Æ73Ò&F’×F÷FÂ–â#ãÇ7ãäÔôäU’”ãÂ÷7ããÆ#â²G¶ÖöæW’†–åF÷FÂ—ÓÂö#ãÂöF—cãÆF—b6Æ73Ò&F’×F÷FÂ#ãÇ7ãäÔôäU’õUCÂ÷7ããÆ#î(‰"G¶ÖöæW’†÷WEF÷FÂ—ÓÂö#ãÂöF—cãÂöF—câG¶Æ—7BæÆVæwF‚òÆF—b6Æ73Ò&F’ÖVçG&–W2#âG¶Æ—7BæÖ‡BÓâÆF—b6Æ73Ò&F’ÖVçG'’#ãÇ7â6Æ73Ò'G&ç67F–öâÖ–6öâ"7G–ÆSÒ&&6¶w&÷VæC¢G¶6B‡Bæ6FVv÷'’’æ6öÆ÷'Ò#âG¶6FVv÷'”–6öâ‡Bæ6FVv÷'’—ÓÂ÷7ããÆF—b6Æ73Ò'G&ç67F–öâÖÖ–â#ãÆ#âG¶W62‡BæFW67&—F–öâ—ÓÂö#ãÇ7ãâG¶W62†6B‡Bæ6FVv÷'’’ææÖR—ÓÂ÷7ããÂöF—cãÇ7â6Æ73Ò'G&ç67F–öâÖÖ÷VçBG·BçG—RÓÓÒv–æ6öÖRròv–æ6öÖRr¢rwÒ#âG·BçG—RÓÓÒv–æ6öÖRròr²r¢~(‰"wÒG¶ÖöæW’‡BæÖ÷VçB—ÓÂ÷7ããÂöF—cæ’æ¦ö–â‚rr—ÓÂöF—cæ¢sÆF—b6Æ73Ò&F’ÖV×G’Öæ÷FR#äæòG&ç67F–öç2öâF†—2F’ãÂöF—câwÖ°¢Ğ¢6ÆVæF$ÖöçF‚æFDWfVçDÆ—7FVæW"‚v6†ævRrÂ‚’Óâ²6VÆV7FVDF’ÒG¶6ÆVæF$ÖöçF‚çfÇVWÒÓ²&VæFW$6ÆVæF"‚“²Ò“°¢Fö7VÖVçBævWDVÆVÖVçD'”–B‚w&WbÖÖöçF‚r’æFDWfVçDÆ—7FVæW"‚v6Æ–6²rÂ‚’Óâ²6öç7BBÒæWrFFR†G¶6ÆVæF$ÖöçF‚çfÇVWÒÓC#££“²Bç6WDÖöçF‚†BævWDÖöçF‚‚’Ò“²6ÆVæF$ÖöçF‚çfÇVRÒÖöçF„¶W’†B“²6VÆV7FVDF’ÒG¶6ÆVæF$ÖöçF‚çfÇVWÒÓ²&VæFW$6ÆVæF"‚“²Ò“°¢Fö7VÖVçBævWDVÆVÖVçD'”–B‚væW‡BÖÖöçF‚r’æFDWfVçDÆ—7FVæW"‚v6Æ–6²rÂ‚’Óâ²6öç7BBÒæWrFFR†G¶6ÆVæF$ÖöçF‚çfÇVWÒÓC#££“²Bç6WDÖöçF‚†BævWDÖöçF‚‚’²“²6ÆVæF$ÖöçF‚çfÇVRÒÖöçF„¶W’†B“²6VÆV7Mzç{h‘éì¶»§q«^wİ[HÜ™Y]È\HH	Ú[˜ÛÛYIÎÈH[ÙH™]\›ˆ[ÈBˆ[ÙHÈÛÛœİ˜]ÈH\œÙP[[İ[
-–Ø[[İ[ÛÛJNÈYˆ
-\˜]ÊH™]\›ˆ[È[[İ[HX]˜XœÊ˜]ÊNÈ\HH˜]ÈÈ	Ù^[œÙIÈˆ	Ú[˜ÛÛYIÎÈBˆYˆ
-Y]H
-X˜\ÙQ\ØÜš\[Ûˆ	‰ˆY]Z[ÊJH™]\›ˆ[ÂˆÛÛœİ\ØÜš\[ÛˆHİ™Ù^KÚK\İ
-™Y™\™[˜ÙJHÈ•İXÚ	ÛˆÛÈ˜[œÙ™\ˆˆˆ]Z[È˜\ÙQ\ØÜš\[ÛÂˆÛÛœİY\˜Ú[˜[YHH]Z[È˜\ÙQ\ØÜš\[ÛÂˆÛÛœİY\˜Ú[Ù^HH›Ü›X[^™SY\˜Ú[Ù^JY\˜Ú[˜[YJNÂˆÛÛœİØ]YÛÜHHİY\ÜĞØ]YÛÜJ	Ø˜\ÙQ\ØÜš\[ÛŸH	Ù]Z[ßH	Ü™Y™\™[˜Ù_X\KY\˜Ú[˜[YJNÂˆ™]\›ˆÈYˆ[\ÜIÚ_KIÑ]K››İÊ
-_X]K\ØÜš\[Û‹[[İ[\KØ]YÛÜKÛÜšYÚ[˜[Ø]YÛÜNˆØ]YÛÜKÛY\˜Ú[Ù^NˆY\˜Ú[Ù^KÜ™X]Y]ˆ]K››İÊ
-KØÛÛ™šY[˜ÙNˆØ]YÛÜHOOH	Ûİ\‰ÈÈ	ÔX\ÙHÚÛÜÙIÈˆ	ÔİYÙÙ\İY	ÈNÂˆJK™š[\Š›ÛÛX[ŠNÂˆYˆ
-Y]K›[™İ
-H›İÈ™]È\œ›ÜŠ	ÕÙHÛİ[¸ &]š[™[H\ØX›H˜[œØXİ[ÛœËˆÚXÚÈ]H]\È[™[[İ[È\™Hš[Y[‹‰ÊNÂˆ™]\›ˆ]NÂˆBˆÛÛœİš[R[œ]HØİ[Y[™Ù][[Y[RY
-	Üİ][Y[Yš[IÊNÂˆÛÛœİ\ØYØ\™HØİ[Y[œ]Y\TÙ[XİÜŠ	Ë\ØYXØ\™	ÊNÂˆ\ØYØ\™˜Y]™[\İ[™\Š	Ù˜YÛİ™\‰Ë]™[OˆÈ]™[œ™]™[Y˜][
+(() => {
+  const STORE_KEY = 'money-moves-v1';
+  const categories = [
+    { id: 'food', name: 'Food', color: '#8ed8b8', icon: 'food' },
+    { id: 'transport', name: 'Transport', color: '#aaaaf0', icon: 'transport' },
+    { id: 'academic', name: 'Academic', color: '#f4cb70', icon: 'academic' },
+    { id: 'transfer', name: 'Transfer', color: '#f3aa95', icon: 'transfer' },
+    { id: 'touchngo', name: "Touch 'n Go", color: '#8ec5e9', icon: 'card' },
+    { id: 'other', name: 'Other', color: '#c8c8bf', icon: 'tag' },
+  ];
+  const categoryColors = ['#c3adf3', '#f3b4a5', '#99dac1', '#f3d27e', '#91c8ee', '#e6a9c3', '#b7ca91'];
+  const merchantSeeds = {
+    food: ['starbucks', 'cama', 'louisa', 'cafe', 'coffee', 'restaurant', 'mcdonald', 'mcdonalds', 'kfc', 'subway', 'ubereats', 'foodpanda', 'deliveroo', 'food mart', '7-eleven', '7 eleven', '711', 'familymart', 'e-mart', 'emart', 'tao bin', 'é¼æ³°è±', 'éº¥ç•¶å‹', 'æ˜Ÿå·´å…‹', 'è·¯æ˜“è', 'å…¨å®¶é¤', 'å…¨å®¶', 'å…¨è¯', 'é¤å»³', 'å°åƒ', 'ä¾¿ç•¶', 'é£²æ–™', 'å’–å•¡', 'æ—©é¤', 'ç«é‹', 'å¤œå¸‚'],
+    transport: ['uber', 'grab', 'grabpay', 'taxi', 'yoxi', '55688', 'metro', 'mrt', 'bus', 'railway', 'rapid rail', 'thsr', 'train', 'äº¤é€š', 'æ·é‹', 'å°éµ', 'é«˜éµ', 'åœè»Š', 'åŠ æ²¹'],
+    academic: ['gumroad', 'miomath', 'oxbridge', 'cam.ac.uk', 'cambridge', 'exam', 'exam centre', 'peperiksaan', 'scribd', 'math camp', 'å­¸è²»', 'è€ƒè©¦'],
+    transfer: ['duitnow qr', 'qr payment', 'bank transfer', 'weekly allowance'],
+    touchngo: ['touch n go', 'touchngo', 'tng transfer'],
+  };
+  const icons = { food: 'food', transport: 'transport', academic: 'academic', transfer: 'transfer', touchngo: 'card', other: 'tag' };
+  const iconPaths = {
+    food: '<path d="M7 3v7m4-7v7M7 7h4m-2 3v11M17 3c-2 2-3 4-3 7h3m0-7v18"/>',
+    transport: '<path d="M5 17V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v10M5 12h14M8 17v2m8-2v2M8 8h.01M16 8h.01M8 15h.01M16 15h.01"/><path d="M8 5l1-2h6l1 2"/>',
+    academic: '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21z"/><path d="M4 5.5v13A2.5 2.5 0 0 1 6.5 16H20M8 7h8m-8 3h8"/>',
+    transfer: '<path d="M4 8h15m-4-4 4 4-4 4M20 16H5m4-4-4 4 4 4"/>',
+    card: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18m-5 5h2"/>',
+    tag: '<path d="M20 13 13 20 4 11V4h7z"/><circle cx="8" cy="8" r="1"/>',
+  };
+  const svgIcon = name => `<svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">${iconPaths[name] || iconPaths.tag}</svg>`;
+  const money = value => {
+    const cents = Math.round(Math.abs(Number(value) || 0) * 100);
+    return `RM ${(Math.floor(cents / 100)).toLocaleString('en-MY')}.${String(cents % 100).padStart(2, '0')}`;
+  };
+  const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  const now = new Date();
+  const monthKey = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
+  const todayISO = () => `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+  const defaultState = () => ({ transactions: [], merchantRules: {} });
+  let state;
+  try { state = JSON.parse(localStorage.getItem(STORE_KEY)) || defaultState(); } catch { state = defaultState(); }
+  if (!Array.isArray(state.transactions)) state.transactions = [];
+  if (!state.merchantRules || typeof state.merchantRules !== 'object') state.merchantRules = {};
+  if (!Array.isArray(state.customCategories)) state.customCategories = [];
+  state.customCategories.forEach((custom, index) => {
+    if (!custom || typeof custom.id !== 'string' || typeof custom.name !== 'string' || categories.some(c => c.id === custom.id)) return;
+    categories.push({ id: custom.id, name: custom.name, color: custom.color || categoryColors[index % categoryColors.length], icon: 'tag' });
+  });
+  if (!Array.isArray(state.files)) state.files = [];
+  if (!Array.isArray(state.removedSources)) state.removedSources = [];
+  const save = () => localStorage.setItem(STORE_KEY, JSON.stringify(state));
+  if (!Array.isArray(state.importedSources)) state.importedSources = [];
+  const octoberStatement = window.MONEY_MOVES_STATEMENT_OCT_2026 || [];
+  const octoberSource = 'bank-muamalat-2026-10';
+  if (octoberStatement.length && !state.importedSources.includes(octoberSource) && !state.removedSources.includes(octoberSource)) {
+    state.transactions.push(...octoberStatement.map(t => ({ ...t, id: `oct-2026-${t.sourceRow}` })));
+    state.importedSources.push(octoberSource);
+  }
+  if (octoberStatement.length && !state.removedSources.includes(octoberSource) && !state.files.some(file => file.id === octoberSource)) {
+    state.files.push({ id: octoberSource, source: octoberSource, name: 'October 2026 statement.pdf', kind: 'PDF', period: 'October 2026', importedAt: Date.now(), transactionCount: state.transactions.filter(t => t.source === octoberSource).length });
+    save();
+  }
+  const cat = id => categories.find(c => c.id === id) || categories[categories.length - 1];
+  const categoryIcon = id => svgIcon(icons[id] || cat(id).icon || 'tag');
+  const byMonth = key => state.transactions.filter(t => t.date.startsWith(key));
+  const sumAmount = list => list.reduce((sum, t) => sum + Math.round(Number(t.amount) * 100), 0) / 100;
+  const txSort = list => [...list].sort((a, b) => b.date.localeCompare(a.date) || (b.createdAt || b.sourceRow || 0) - (a.createdAt || a.sourceRow || 0));
+  const toast = message => { const el = document.getElementById('toast'); el.textContent = message; el.classList.add('show'); clearTimeout(toast.timer); toast.timer = setTimeout(() => el.classList.remove('show'), 2400); };
 
-NÈ\ØYØ\™˜Û\ÜÓ\İ˜Y
-	Ù˜YË[İ™\‰ÊNÈJNÂˆ\ØYØ\™˜Y]™[\İ[™\Š	Ù˜YÛX]™IË]™[OˆÈYˆ
-]\ØYØ\™˜ÛÛZ[œÊ]™[œ™[]Y\™Ù]
-JH\ØYØ\™˜Û\ÜÓ\İœ™[[İ™J	Ù˜YË[İ™\‰ÊNÈJNÂˆ\ØYØ\™˜Y]™[\İ[™\Š	Ù›Ü	Ë]™[OˆÈ]™[œ™]™[Y˜][
+  const overviewMonth = document.getElementById('overview-month');
+  const calendarMonth = document.getElementById('calendar-month');
+  const latestMonth = state.transactions.map(t => t.date.slice(0, 7)).sort().at(-1) || monthKey(now);
+  overviewMonth.value = latestMonth; calendarMonth.value = latestMonth;
+  const makeCategoryOptions = selected => categories.map(c => `<option value="${esc(c.id)}" ${selected === c.id ? 'selected' : ''}>${esc(c.name)}</option>`).join('');
 
-NÈ\ØYØ\™˜Û\ÜÓ\İœ™[[İ™J	Ù˜YË[İ™\‰ÊNÈÛÛœİš[HH]™[™]U˜[œÙ™\‹™š[\ÏË–ÌNÈYˆ
-š[JH[™Tİ][Y[š[Jš[JNÈJNÂˆš[R[œ]˜Y]™[\İ[™\Š	ØÚ[™ÙIË\Ş[˜È
+  function setTab(name) {
+    const selectedView = document.getElementById(`view-${name}`);
+    const selectedButton = document.querySelector(`.tab[data-tab="${name}"]`);
+    if (!selectedView || !selectedButton) return;
+    document.querySelectorAll('.tab').forEach(button => {
+      const selected = button === selectedButton;
+      button.classList.toggle('active', selected);
+      button.setAttribute('aria-pressed', String(selected));
+    });
+    document.querySelectorAll('.view').forEach(view => {
+      const selected = view === selectedView;
+      view.classList.toggle('active', selected);
+      view.hidden = !selected;
+    });
+    if (name === 'calendar') renderCalendar();
+    if (name === 'import') { renderFiles(); renderCategoryChips(); }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  document.querySelector('.tabs').addEventListener('click', event => {
+    const button = event.target.closest('.tab[data-tab]');
+    if (!button || !event.currentTarget.contains(button)) return;
+    event.preventDefault();
+    setTab(button.dataset.tab);
+  });
+  document.querySelectorAll('[data-open-tab]').forEach(button => button.addEventListener('click', () => setTab(button.dataset.openTab)));
 
-HOˆÂˆÛÛœİš[HHš[R[œ]™š[\ÏË–ÌNÈYˆ
-Yš[JH™]\›Âˆ]ØZ][™Tİ][Y[š[Jš[JNÂˆš[R[œ]˜[YHH	ÉÎÂˆJNÂˆ\Ş[˜È[˜İ[Ûˆ[™Tİ][Y[š[Jš[JHÂˆYˆ
-K×ŠÜİŸ
-IÚK\İ
-š[K›˜[YJJHÈØ\İ
-	ÔX\ÙHÚÛÜÙHHÔÕˆÜˆš[K‰ÊNÈ™]\›ÈBˆHÈÛÛœİÛÛ[ÈH]ØZ]š[K^
+  function renderOverview() {
+    const key = overviewMonth.value || monthKey(now); const list = byMonth(key);
+    const income = sumAmount(list.filter(t => t.type === 'income'));
+    const spent = sumAmount(list.filter(t => t.type === 'expense'));
+    document.getElementById('net-balance').textContent = `${income - spent < 0 ? 'âˆ’' : ''}${money(income - spent)}`;
+    document.getElementById('income-total').textContent = money(income);
+    document.getElementById('spend-total').textContent = money(spent);
+    const labelDate = new Date(`${key}-01T12:00:00`);
+    document.getElementById('category-month-label').textContent = labelDate.toLocaleDateString('en-US', { month: 'short', year: 'numeric' }).toUpperCase();
+    document.getElementById('donut-total').textContent = money(spent);
+    const expenses = list.filter(t => t.type === 'expense');
+    const centsByCategory = new Map(); expenses.forEach(t => centsByCategory.set(t.category, (centsByCategory.get(t.category) || 0) + Math.round(Number(t.amount) * 100)));
+    const sums = new Map([...centsByCategory.entries()].map(([id, cents]) => [id, cents / 100]));
+    const ranked = [...sums.entries()].sort((a, b) => b[1] - a[1]);
+    let angle = 0;
+    const segments = ranked.map(([id, amount]) => { const start = angle; angle += spent ? amount / spent * 360 : 0; return `${cat(id).color} ${start}deg ${angle}deg`; });
+    document.getElementById('donut').style.background = segments.length ? `conic-gradient(${segments.join(',')})` : 'conic-gradient(#eae9e2 0 100%)';
+    document.getElementById('category-list').innerHTML = ranked.length ? ranked.slice(0, 6).map(([id, amount]) => `<div class="category-row"><i class="category-dot" style="background:${cat(id).color}"></i><span class="category-name">${esc(cat(id).name)}</span><span class="category-amount">${money(amount)}</span></div>`).join('') : '<div class="category-empty">No expenses this month.</div>';
+    const recent = txSort(list).slice(0, 4);
+    document.getElementById('recent-list').innerHTML = recent.length ? recent.map(renderRecent).join('') : '<div class="category-empty" style="padding:24px 0">No transactions this month.<br><button class="text-button" data-open-tab="import">Import statement <svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></button></div>';
+    document.querySelectorAll('#recent-list [data-open-tab]').forEach(button => button.addEventListener('click', () => setTab(button.dataset.openTab)));
+  }
+  function renderRecent(t) {
+    return `<div class="recent-item"><span class="transaction-icon" style="background:${cat(t.category).color}">${categoryIcon(t.category)}</span><div class="transaction-main"><b>${esc(t.description)}</b><span>${new Date(`${t.date}T12:00:00`).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })} Â· ${esc(cat(t.category).name)}</span></div><span class="transaction-amount ${t.type === 'income' ? 'income' : ''}">${t.type === 'income' ? '+' : 'âˆ’'}${money(t.amount)}</span></div>`;
+  }
+  overviewMonth.addEventListener('change', renderOverview);
 
-NÈ[™[™Ñš[S˜[YHHš[K›˜[YNÈ[™[™Ò[\ÜHX\›İÜÊ\œÙPÔÕŠÛÛ[Ëœ™\XÙJ×—Q‘Q‘‹Ë	ÉÊJJNÈ™[™\”™]šY]Êš[K›˜[YJNÈØİ[Y[™Ù][[Y[RY
-	Ü™]šY]ËX\™XIÊKœØÜ›Û[ÕšY]ÊÈ™Z]š[Üˆ	ÜÛ[Ûİ	Ë›ØÚÎˆ	Üİ\	ÈJNÈBˆØ]Ú
-\œ›ÜŠHÈØ\İ
-\œ›Ü‹›Y\ÜØYÙH	ĞÛİ[›İ™XY]š[K‰ÊNÈBˆBˆ][™[™Ò[\ÜH×NÈ][™[™Ñš[S˜[YHH	ÉÎÂˆÛÛœİØ]YÛÜQX[ÙÈHØİ[Y[™Ù][[Y[RY
-	ØØ]YÛÜKYX[ÙÉÊNÂˆØİ[Y[™Ù][[Y[RY
-	Û™]ËXØ]YÛÜKX]Û‰ÊK˜Y]™[\İ[™\Š	ØÛXÚÉË
+  let selectedDay = `${calendarMonth.value}-01`;
+  function renderCalendar() {
+    const key = calendarMonth.value || monthKey(now); const [year, month] = key.split('-').map(Number);
+    const first = new Date(year, month - 1, 1); const offset = (first.getDay() + 6) % 7;
+    const daysIn = new Date(year, month, 0).getDate(); const prevDays = new Date(year, month - 1, 0).getDate();
+    document.getElementById('calendar-title').textContent = first.toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
+    const monthTransactions = byMonth(key); const daily = new Map(); monthTransactions.forEach(t => { const group = daily.get(t.date) || { income: 0, expense: 0 }; group[t.type] += Math.round(Number(t.amount) * 100) / 100; daily.set(t.date, group); });
+    let cells = '';
+    for (let index = 0; index < 42; index++) {
+      let day, date, other = false;
+      if (index < offset) { day = prevDays - offset + index + 1; date = new Date(year, month - 2, day); other = true; }
+      else if (index >= offset + daysIn) { day = index - offset - daysIn + 1; date = new Date(year, month, day); other = true; }
+      else { day = index - offset + 1; date = new Date(year, month - 1, day); }
+      const dateKey = `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
+      const totals = daily.get(dateKey); const hasIn = totals?.income > 0, hasOut = totals?.expense > 0;
+      const dayAmount = value => Math.abs(Number(value) || 0).toLocaleString('en-MY', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      const amounts = totals ? `${hasIn ? `<span class="day-amount income">+${dayAmount(totals.income)}</span>` : ''}${hasOut ? `<span class="day-amount expense">âˆ’${dayAmount(totals.expense)}</span>` : ''}` : '';
+      cells += `<button class="day-cell ${other ? 'other-month' : ''} ${dateKey === selectedDay ? 'selected' : ''} ${dateKey === todayISO() ? 'today' : ''}" data-date="${dateKey}" aria-label="${date.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}${totals ? `, money in ${money(totals.income)}, money out ${money(totals.expense)}` : ''}"><span class="day-number">${day}</span>${amounts}</button>`;
+    }
+    document.getElementById('calendar-days').innerHTML = cells;
+    document.querySelectorAll('.day-cell').forEach(button => button.addEventListener('click', () => { selectedDay = button.dataset.date; if (selectedDay.slice(0, 7) !== calendarMonth.value) calendarMonth.value = selectedDay.slice(0, 7); renderCalendar(); }));
+    renderDayDetail(selectedDay);
+  }
+  function renderDayDetail(dateKey) {
+    const list = txSort(state.transactions.filter(t => t.date === dateKey));
+    const inTotal = sumAmount(list.filter(t => t.type === 'income'));
+    const outTotal = sumAmount(list.filter(t => t.type === 'expense'));
+    const date = new Date(`${dateKey}T12:00:00`);
+    const box = document.getElementById('day-detail'); box.classList.toggle('empty-day', !list.length);
+    box.innerHTML = `<span class="day-kicker">${dateKey === todayISO() ? 'TODAY Â· ' : ''}${date.toLocaleDateString('en-US', { weekday: 'long' }).toUpperCase()}</span><h3>${date.toLocaleDateString('en-US', { month: 'long', day: 'numeric' })}</h3><div class="day-total-grid"><div class="day-total in"><span>MONEY IN</span><b>+${money(inTotal)}</b></div><div class="day-total"><span>MONEY OUT</span><b>âˆ’${money(outTotal)}</b></div></div>${list.length ? `<div class="day-entries">${list.map(t => `<div class="day-entry"><span class="transaction-icon" style="background:${cat(t.category).color}">${categoryIcon(t.category)}</span><div class="transaction-main"><b>${esc(t.description)}</b><span>${esc(cat(t.category).name)}</span></div><span class="transaction-amount ${t.type === 'income' ? 'income' : ''}">${t.type === 'income' ? '+' : 'âˆ’'}${money(t.amount)}</span></div>`).join('')}</div>` : '<div class="day-empty-note">No transactions on this day.</div>'}`;
+  }
+  calendarMonth.addEventListener('change', () => { selectedDay = `${calendarMonth.value}-01`; renderCalendar(); });
+  document.getElementById('prev-month').addEventListener('click', () => { const d = new Date(`${calendarMonth.value}-01T12:00:00`); d.setMonth(d.getMonth() - 1); calendarMonth.value = monthKey(d); selectedDay = `${calendarMonth.value}-01`; renderCalendar(); });
+  document.getElementById('next-month').addEventListener('click', () => { const d = new Date(`${calendarMonth.value}-01T12:00:00`); d.setMonth(d.getMonth() + 1); calendarMonth.value = monthKey(d); selectedDay = `${calendarMonth.value}-01`; renderCalendar(); });
 
-HOˆÈØİ[Y[œ]Y\TÙ[XİÜŠ	ÈØØ]YÛÜKY›Ü›HÛ˜[YOH›˜[YH—IÊK˜[YHH	ÉÎÈØ]YÛÜQX[ÙËœÚİÓ[Ù[
-
-NÈJNÂˆØİ[Y[œ]Y\TÙ[XİÜ[
-	ÖÙ]KXÛÜÙKXØ]YÛÜWIÊK™›Ü‘XXÚ
-]ÛˆOˆ]Û‹˜Y]™[\İ[™\Š	ØÛXÚÉË
-
-HOˆØ]YÛÜQX[ÙË˜ÛÜÙJ
-JJNÂˆØ]YÛÜQX[ÙË˜Y]™[\İ[™\Š	ØÛXÚÉË]™[OˆÈYˆ
-]™[\™Ù]OOHØ]YÛÜQX[ÙÊHØ]YÛÜQX[ÙË˜ÛÜÙJ
-NÈJNÂˆØİ[Y[™Ù][[Y[RY
-	ØØ]YÛÜKY›Ü›IÊK˜Y]™[\İ[™\Š	ÜİX›Z]	Ë]™[OˆÂˆ]™[œ™]™[Y˜][
-
-NÂˆÛÛœİ˜[YHH™]È›Ü›Q]J]™[˜İ\œ™[\™Ù]
-K™Ù]
-	Û˜[YIÊKš[J
-NÂˆYˆ
-[˜[YJHÈØ\İ
-	Ñ[\ˆHØ]YÛÜH˜[YK‰ÊNÈ™]\›ÈBˆYˆ
-Ø]YÛÜšY\ËœÛÛYJØ]YÛÜHOˆØ]YÛÜK›˜[YKÓİÙ\Ø\ÙJ
-HOOH˜[YKÓİÙ\Ø\ÙJ
-JJHÈØ\İ
-	Õ]Ø]YÛÜH[™XYH^\İË‰ÊNÈ™]\›ÈBˆÛÛœİ˜\ÙHHİ\İÛKIÛ˜[YK››Ü›X[^™J	Ó‘’Ñ	ÊKœ™\XÙJÖ×LÌWLÍ™—KÙË	ÉÊKÓİÙ\Ø\ÙJ
-Kœ™\XÙJÖ×˜K^ŒNWJËÙË	ËIÊKœ™\XÙJ×‹_IÙË	ÉÊ_XÂˆ]YH˜\ÙHOOH	Øİ\İÛKIÈÈİ\İÛKIØÜ\Ëœ˜[™ÛUURQ
-
-_Xˆ˜\ÙNÈ]İY™š^HÂˆÚ[H
-Ø]YÛÜšY\ËœÛÛYJØ]YÛÜHOˆØ]YÛÜKšYOOHY
-JHYH	Ø˜\Ù_KIÜİY™š^
-ÊßXÂˆÛÛœİİ\İÛHHÈY˜[YKÛÛÜˆØ]YÛÜPÛÛÜœÖÜİ]K˜İ\İÛPØ]YÛÜšY\Ë›[™İ	HØ]YÛÜPÛÛÜœË›[™İKXÛÛˆ	İYÉÈNÂˆØ]YÛÜšY\Ëœ\Ú
-İ\İÛJNÈİ]K˜İ\İÛPØ]YÛÜšY\Ëœ\Ú
-İ\İÛJNÈØ]™J
-NÈØ]YÛÜQX[ÙË˜ÛÜÙJ
-NÈ]™[˜İ\œ™[\™Ù]œ™\Ù]
-
-NÈ™[™\Ø]YÛÜPÚ\Ê
-NÈ™[™\‘š[\Ê
-NÂˆYˆ
-[™[™Ò[\Ü›[™İ
-H™[™\”™]šY]Ê[™[™Ñš[S˜[YJNÂˆØ\İ
-8 '	Û˜[Y_x 'HYY˜
-NÂˆJNÂˆ[˜İ[Ûˆ™[™\Ø]YÛÜPÚ\Ê
-HÂˆØİ[Y[™Ù][[Y[RY
-	ØØ]YÛÜKXÚ\[\İ	ÊKš[›™\’SHØ]YÛÜšY\Ë›X\
-Ø]YÛÜHOˆÜ[ˆÛ\ÜÏH˜Ø]YÛÜKXÚ\ˆİ[OH‹KXÚ\XÛÛÜ‰ØØ]YÛÜK˜ÛÛÜŸHOÚO‰Ù\ØÊØ]YÛÜK›˜[YJ_OÜÜ[˜
-Kš›Ú[Š	ÉÊNÂˆBˆ[˜İ[Ûˆ™[™\‘š[\Ê
-HÂˆÛÛœİÛÛZ[™\ˆHØİ[Y[™Ù][[Y[RY
-	İ\ØYYYš[\Ë[\İ	ÊNÂˆYˆ
-\İ]K™š[\Ë›[™İ
-HÈÛÛZ[™\‹š[›™\’SH	ÏÛ\ÜÏH™š[KY[\H“›È[\ÜYš[\ËÜ‰ÎÈ™]\›ÈBˆÛÛœİš[\ÈHË‹‹œİ]K™š[\×KœÛÜ
-
-KŠHOˆ
-‹š[\ÜY]
-HH
-Kš[\ÜY]
-JNÂˆÛÛZ[™\‹š[›™\’SHš[\Ë›X\
-š[HOˆÂˆÛÛœİ[šÙYHİ]K˜[œØXİ[ÛœË™š[\ŠOˆœÛİ\˜ÙHOOHš[KœÛİ\˜ÙHœÛİ\˜ÙHOOHš[KšY
-NÂˆÛÛœİ[˜ÛÛZ[™ÈHİ[P[[İ[
-[šÙY™š[\ŠOˆ\HOOH	Ú[˜ÛÛYIÊJNÂˆÛÛœİİ]ÛÚ[™ÈHİ[P[[İ[
-[šÙY™š[\ŠOˆ\HOOH	Ù^[œÙIÊJNÂˆ™]\›ˆ]ˆÛ\ÜÏH™š[K\›İÈ]ˆÛ\ÜÏH™š[K\İ[[X\HÜ[ˆÛ\ÜÏH™š[KZXÛÛˆ‰Ù\ØÊš[KšÚ[™	ĞÔÕ‰Ê_OÜÜ[]ˆÛ\ÜÏH™š[K[Y]H‰Ù\ØÊš[K›˜[YJ_OØÜ[‰Ù\ØÊš[Kœ\š[Ù	Ôİ][Y[	Ê_H0­È	Û[šÙY›[™İH˜[œØXİ[ÛœÏÜÜ[Ù]]ÛˆÛ\ÜÏHœ™[[İ™KYš[Hˆ]K\™[[İ™KYš[OH‰Ù\ØÊš[KšY
-_Hˆ\šXK[X™[H”™[[İ™H	Ù\ØÊš[K›˜[YJ_H”™[[İ™OØ]ÛÙ]]Z[ÈÛ\ÜÏH™š[KY]Z[Èİ[[X\O•šY]È˜[œØXİ[ÛœÈÜ[ŠÉÛ[Û™^J[˜ÛÛZ[™Ê_H[ˆ0­È8¢$‰Û[Û™^Jİ]ÛÚ[™Ê_Hİ]ÜÜ[Üİ[[X\O]ˆÛ\ÜÏH™š[K]X›K]Ü˜\X›HÛ\ÜÏHœ™]šY]Ë]X›HXY‘]Oİ‘\ØÜš\[Ûİ[[İ[İØ]YÛÜOİİİXY›ÙO‰İÛÜ
-[šÙY
-K›X\
-Oˆ‰Ù\ØÊ™]J_Oİ‰Ù\ØÊ™\ØÜš\[ÛŠ_Oİ‰İ\HOOH	Ú[˜ÛÛYIÈÈ	ÊÉÈˆ	ø¢$‰ßIÛ[Û™^J˜[[İ[
-_OİÙ[Xİ]KYš[K]˜[œØXİ[Û‹ZYH‰Ù\ØÊšY
-_Hˆ\šXK[X™[HØ]YÛÜH›Üˆ	Ù\ØÊ™\ØÜš\[ÛŠ_H‰ÛXZÙPØ]YÛÜSÜ[ÛœÊ˜Ø]YÛÜJ_OÜÙ[Xİİİ˜
-Kš›Ú[Š	ÉÊ_Oİ›ÙOİX›OÙ]Ù]Z[ÏÙ]˜ÂˆJKš›Ú[Š	ÉÊNÂˆÛÛZ[™\‹œ]Y\TÙ[XİÜ[
-	ÖÙ]KYš[K]˜[œØXİ[Û‹ZYIÊK™›Ü‘XXÚ
-Ù[XİOˆÙ[Xİ˜Y]™[\İ[™\Š	ØÚ[™ÙIË
-
-HOˆÂˆÛÛœİ˜[œØXİ[ÛˆHİ]K˜[œØXİ[ÛœË™š[™
-OˆšYOOHÙ[Xİ™]\Ù]™š[U˜[œØXİ[Û’Y
-NÂˆYˆ
-]˜[œØXİ[ÛŠH™]\›Âˆ˜[œØXİ[Û‹˜Ø]YÛÜHHÙ[Xİ˜[YNÂˆÛÛœİÙ^HH˜[œØXİ[Û‹›Y\˜Ú[Ù^H›Ü›X[^™SY\˜Ú[Ù^J˜[œØXİ[Û‹™\ØÜš\[ÛŠNÂˆYˆ
-Ù^JHİ]K›Y\˜Ú[[\ÖÚÙ^WHH˜[œØXİ[Û‹˜Ø]YÛÜNÂˆØ]™J
-NÈ™[™\“İ™\šY]Ê
-NÈ™[™\Ø[[™\Š
-NÂˆJJNÂˆÛÛZ[™\‹œ]Y\TÙ[XİÜ[
-	ÖÙ]K\™[[İ™KYš[WIÊK™›Ü‘XXÚ
-]ÛˆOˆ]Û‹˜Y]™[\İ[™\Š	ØÛXÚÉË
-
-HOˆÂˆÛÛœİš[HHİ]K™š[\Ë™š[™
-][HOˆ][KšYOOH]Û‹™]\Ù]œ™[[İ™Qš[JNÂˆYˆ
-Yš[JH™]\›ÂˆÛÛœİ[šÙYHİ]K˜[œØXİ[ÛœË™š[\ŠOˆœÛİ\˜ÙHOOHš[KœÛİ\˜ÙHœÛİ\˜ÙHOOHš[KšY
-K›[™İÂˆYˆ
-]Ú[™İË˜ÛÛ™š\›J™[[İ™H8 '	Ùš[K›˜[Y_x 'H[™]È	Û[šÙYH˜[œØXİ[ÛœÏØ
-JH™]\›ÂˆÛÛœİÛİ\˜ÙHHš[KœÛİ\˜ÙHš[KšYÂˆİ]K˜[œØXİ[ÛœÈHİ]K˜[œØXİ[ÛœË™š[\ŠOˆœÛİ\˜ÙHOOHÛİ\˜ÙH	‰ˆœÛİ\˜ÙHOOHš[KšY
-NÂˆİ]K™š[\ÈHİ]K™š[\Ë™š[\Š][HOˆ][KšYOOHš[KšY
-NÂˆYˆ
-\İ]Kœ™[[İ™YÛİ\˜Ù\Ëš[˜ÛY\ÊÛİ\˜ÙJJHİ]Kœ™[[İ™YÛİ\˜Ù\Ëœ\Ú
-Ûİ\˜ÙJNÂˆØ]™J
-NÈ™[™\[
-
-NÈØ\İ
-	Ñš[H[™˜[œØXİ[ÛœÈ™[[İ™Y‰ÊNÂˆJJNÂˆBˆ[˜İ[Ûˆ™[™\”™]šY]Êš[S˜[YJHÂˆÛÛœİ\™XHHØİ[Y[™Ù][[Y[RY
-	Ü™]šY]ËX\™XIÊNÈ\™XKšY[ˆH˜[ÙNÂˆ\™XK™]\Ù]™š[[˜[YHHš[S˜[YNÂˆ\™XKš[›™\’SH]ˆÛ\ÜÏHœ™]šY]ËZXY\ˆ]Ï”™]šY]È	Ü[™[™Ò[\Ü›[™İH˜[œØXİ[ÛœÏÚÏÜ[ˆÛ\ÜÏHœİ\X˜YÙH‰Ù\ØÊš[S˜[YJ_OÜÜ[Ù]]ÛˆÛ\ÜÏH^X]ÛˆˆYH›™]ËXØ]YÛÜKYœ›ÛK\™]šY]ÈŠÈ™]ÈØ]YÛÜOØ]ÛÙ]Û\ÜÏHœÙXİ[Û‹\İX]Hˆİ[OH›X\™Ú[ŒLœÚ[™ÙH[HØ]YÛÜH™Y›Ü™HØ]š[™ËÜ]ˆÛ\ÜÏHœ™]šY]Ë]X›K]Ü˜\X›HÛ\ÜÏHœ™]šY]Ë]X›HXY‘]Oİ‘\ØÜš\[Ûİ[[İ[İØ]YÛÜOİİİXY›ÙO‰Ü[™[™Ò[\Ü›X\
-
-JHOˆ‰Ù\ØÊ™]J_Oİ‰Ù\ØÊ™\ØÜš\[ÛŠ_OØİ‰İ\HOOH	Ú[˜ÛÛYIÈÈ	ÊÉÈˆ	ø¢$‰ßIÛ[Û™^J˜[[İ[
-_OİÙ[Xİ]K\™]šY]ËZ[™^H‰Ú_Hˆ\šXK[X™[HØ]YÛÜH›Üˆ	Ù\ØÊ™\ØÜš\[ÛŠ_H‰ÛXZÙPØ]YÛÜSÜ[ÛœÊ˜Ø]YÛÜJ_OÜÙ[Xİİİ˜
-Kš›Ú[Š	ÉÊ_Oİ›ÙOİX›OÙ]]ˆÛ\ÜÏHœ™]šY]ËXXİ[ÛœÈ]ÛˆÛ\ÜÏH˜]Ûˆ]Û‹[YÚˆYH˜Ø[˜Ù[Z[\ÜØ[˜Ù[Ø]Û]ÛˆÛ\ÜÏH˜]Ûˆ]Û‹Y\šÈˆYH˜ÛÛ™š\›KZ[\Ü”Ø]™H	Ü[™[™Ò[\Ü›[™İH˜[œØXİ[ÛœÏØ]ÛÙ]˜ÂˆØİ[Y[™Ù][[Y[RY
-	Û™]ËXØ]YÛÜKYœ›ÛK\™]šY]ÉÊK˜Y]™[\İ[™\Š	ØÛXÚÉË
-
-HOˆØ]YÛÜQX[ÙËœÚİÓ[Ù[
-
-JNÂˆ\™XKœ]Y\TÙ[XİÜ[
-	ÖÙ]K\™]šY]ËZ[™^IÊK™›Ü‘XXÚ
-Ù[XİOˆÙ[Xİ˜Y]™[\İ[™\Š	ØÚ[™ÙIË
-
-HOˆÈ[™[™Ò[\ÜÓ[X™\ŠÙ[Xİ™]\Ù]œ™]šY]Ò[™^
-WK˜Ø]YÛÜHHÙ[Xİ˜[YNÈ[™[™Ò[\ÜÓ[X™\ŠÙ[Xİ™]\Ù]œ™]šY]Ò[™^
-WK—ØÛÛ™šY[˜ÙHH	ĞÚXÚÙYH[İIÎÈJJNÂˆØİ[Y[™Ù][[Y[RY
-	ØØ[˜Ù[Z[\Ü	ÊK˜Y]™[\İ[™\Š	ØÛXÚÉË
-
-HOˆÈ[™[™Ò[\ÜH×NÈ[™[™Ñš[S˜[YHH	ÉÎÈ\™XKšY[ˆHYNÈ\™XKš[›™\’SH	ÉÎÈJNÂˆØİ[Y[™Ù][[Y[RY
-	ØÛÛ™š\›KZ[\Ü	ÊK˜Y]™[\İ[™\Š	ØÛXÚÉË
-
-HOˆÂˆÛÛœİÛ›İÛˆH™]ÈÙ]
-İ]K˜[œØXİ[ÛœË›X\
-Oˆ	İ™]__	İ™\ØÜš\[Û‹ÓİÙ\Ø\ÙJ
-__	İ˜[[İ[_	İ\_X
-JNÈ]YYHÚÚ\YHÈÛÛœİš[RYHÜ\Ëœ˜[™ÛUURQ
-
-NÈÛÛœİÜ™X]Y]H]K››İÊ
-NÂˆÛÛœİ\š[ÙHË‹‹›™]ÈÙ]
-[™[™Ò[\Ü›X\
-Oˆ™]KœÛXÙJÊJJWKœÛÜ
-
-Kš›Ú[Š	Ë	ÊNÂˆ[™[™Ò[\Ü™›Ü‘XXÚ
-OˆÈÛÛœİÙ^HH	İ™]__	İ™\ØÜš\[Û‹ÓİÙ\Ø\ÙJ
-__	İ˜[[İ[_	İ\_XÈYˆ
-Û›İÛ‹š\ÊÙ^JJHÈÚÚ\Y
-ÊÎÈ™]\›ÈHÛ›İÛ‹˜Y
-Ù^JNÈYˆ
-˜Ø]YÛÜHOOH—ÛÜšYÚ[˜[Ø]YÛÜJHİ]K›Y\˜Ú[[\Öİ—ÛY\˜Ú[Ù^H›Ü›X[^™SY\˜Ú[Ù^J™\ØÜš\[ÛŠWHH˜Ø]YÛÜNÈİ]K˜[œØXİ[ÛœËœ\Ú
-ÈYˆÜ\Ëœ˜[™ÛUURQ
-
-KÛİ\˜ÙNˆš[RYY\˜Ú[Ù^Nˆ—ÛY\˜Ú[Ù^K]Nˆ™]K\ØÜš\[Ûˆ™\ØÜš\[Û‹[[İ[ˆ˜[[İ[\Nˆ\KØ]YÛÜNˆ˜Ø]YÛÜKÜ™X]Y]JNÈYY
-ÊÎÈJNÂˆYˆ
-YY
-Hİ]K™š[\Ëœ\Ú
-ÈYˆš[RYÛİ\˜ÙNˆš[RY˜[YNˆ[™[™Ñš[S˜[YHš[S˜[YKÚ[™ˆ
-[™[™Ñš[S˜[YHš[S˜[YJKœÜ]
-	Ë‰ÊKœÜ
-
-KÕ\\Ø\ÙJ
-K\š[Ùˆ\š[Ù	Ôİ][Y[	Ë[\ÜY]ˆÜ™X]Y]˜[œØXİ[ÛÛİ[ˆYYJNÂˆØ]™J
-NÈ[™[™Ò[\ÜH×NÈ[™[™Ñš[S˜[YHH	ÉÎÈ\™XKšY[ˆHYNÈ\™XKš[›™\’SH	ÉÎÈ™[™\[
-
-NÈØ\İ
-	ØYYH˜[œØXİ[ÛœÈØ]™Y	ÜÚÚ\YÈ0­È	ÜÚÚ\YH\XØ]\ÈÚÚ\Yˆ	ÉßK˜
-NÂˆJNÂˆBˆ]Y™\œ™Y[œİ[›Û\H[ÂˆÛÛœİ[œİ[]ÛˆHØİ[Y[™Ù][[Y[RY
-	Ú[œİ[X\	ÊNÂˆÛÛœİ[™XYR[œİ[YHÚ[™İË›X]ÚYYXJ	Ê\Ü^K[[ÙNˆİ[™[Û™JIÊK›X]Ú\ÈÚ[™İË›˜]šYØ]Ü‹œİ[™[Û™HOOHYNÂˆYˆ
-[™XYR[œİ[Y
-H[œİ[]Û‹šY[ˆHYNÂˆÚ[™İË˜Y]™[\İ[™\Š	Ø™Y›Ü™Z[œİ[›Û\	Ë]™[OˆÈ]™[œ™]™[Y˜][
-
-NÈY™\œ™Y[œİ[›Û\H]™[È[œİ[]Û‹šY[ˆH˜[ÙNÈJNÂˆÚ[™İË˜Y]™[\İ[™\Š	Ø\[œİ[Y	Ë
-
-HOˆÈ[œİ[]Û‹šY[ˆHYNÈY™\œ™Y[œİ[›Û\H[ÈØ\İ
-	Ğ\[œİ[Y‰ÊNÈJNÂˆ[œİ[]Û‹˜Y]™[\İ[™\Š	ØÛXÚÉË\Ş[˜È
-
-HOˆÂˆÛÛœİÙXİ\™SÜšYÚ[ˆHØØ][Û‹œ›İØÛÛOOH	ÚÎ‰ÈØØ][Û‹šÜİ˜[YHOOH	ÛØØ[Üİ	ÈØØ][Û‹šÜİ˜[YHOOH	ÌLËŒŒŒIÎÂˆYˆ
-\ÙXİ\™SÜšYÚ[ŠHÈØ\İ
-	ÒÜİ\È\][ˆÈY™\ÜÈ™Y›Ü™H[œİ[[™È]‰ÊNÈ™]\›ÈBˆYˆ
-Y™\œ™Y[œİ[›Û\
-HÂˆ]ØZ]Y™\œ™Y[œİ[›Û\œ›Û\
-
-NÂˆÛÛœİÚÚXÙHH]ØZ]Y™\œ™Y[œİ[›Û\\Ù\ÚÚXÙNÂˆYˆ
-ÚÚXÙK›İ]ÛÛYHOOH	ØXØÙ\Y	ÊH[œİ[]Û‹šY[ˆHYNÂˆY™\œ™Y[œİ[›Û\H[Âˆ™]\›ÂˆBˆÛÛœİ[ÜÈHÚ\Û™_\Y\ÙÚK\İ
-˜]šYØ]Ü‹\Ù\YÙ[
-NÂˆØ\İ
-[ÜÈÈ	Õ\Ú\™K[ˆYÈÛYHØÜ™Y[‹‰Èˆ	ÓÜ[ˆ[İ\ˆœ›İÜÙ\ˆY[H[™ÚÛÜÙH[œİ[\ÜˆYÈÛYHØÜ™Y[‹‰ÊNÂˆJNÂˆØİ[Y[™Ù][[Y[RY
-	Ø˜XÚİ\Y]IÊK˜Y]™[\İ[™\Š	ØÛXÚÉË
-
-HOˆÂˆÛÛœİ˜XÚİ\HÈ›Ü›X]ˆ	Û[Û™^K[[İ™\ËX˜XÚİ\	Ë™\œÚ[ÛˆK^ÜY]ˆ™]È]J
-KÒTÓÔİš[™Ê
-K˜[œØXİ[ÛœÎˆİ]K˜[œØXİ[ÛœËİ\İÛPØ]YÛÜšY\Îˆİ]K˜İ\İÛPØ]YÛÜšY\ËY\˜Ú[[\Îˆİ]K›Y\˜Ú[[\Ëš[\Îˆİ]K™š[\Ë[\ÜYÛİ\˜Ù\Îˆİ]Kš[\ÜYÛİ\˜Ù\Ë™[[İ™YÛİ\˜Ù\Îˆİ]Kœ™[[İ™YÛİ\˜Ù\ÈNÂˆÛÛœİ\›HT“˜Ü™X]SØš™XİT“
-™]È›ØŠÒ”ÓÓ‹œİš[™ÚYJ˜XÚİ\[ŠWKÈ\Nˆ	Ø\XØ][Û‹ÚœÛÛ‰ÈJJNÂˆÛÛœİ[šÈHØİ[Y[˜Ü™X]Q[[Y[
-	ØIÊNÈ[šËš™YˆH\›È[šË™İÛ›ØYH[Û™^K[[İ™\ËX˜XÚİ\IİÙ^RTÓÊ
-_KšœÛÛ˜È[šË˜ÛXÚÊ
-NÂˆÙ][Y[İ]
-
-
-HOˆT“œ™]›ÚÙSØš™XİT“
-\›
-KL
-NÂˆJNÂˆÛÛœİ˜XÚİ\š[R[œ]HØİ[Y[™Ù][[Y[RY
-	Ø˜XÚİ\Yš[IÊNÂˆØİ[Y[™Ù][[Y[RY
-	Ü™\İÜ™KY]IÊK˜Y]™[\İ[™\Š	ØÛXÚÉË
-
-HOˆ˜XÚİ\š[R[œ]˜ÛXÚÊ
-JNÂˆ˜XÚİ\š[R[œ]˜Y]™[\İ[™\Š	ØÚ[™ÙIË\Ş[˜È
-
-HOˆÂˆÛÛœİš[HH˜XÚİ\š[R[œ]™š[\ÏË–ÌNÈYˆ
-Yš[JH™]\›ÂˆHÂˆÛÛœİ˜XÚİ\H”ÓÓ‹œ\œÙJ]ØZ]š[K^
-
-JNÂˆYˆ
-˜XÚİ\™›Ü›X]OOH	Û[Û™^K[[İ™\ËX˜XÚİ\	ÈP\œ˜^Kš\Ğ\œ˜^J˜XÚİ\˜[œØXİ[ÛœÊJH›İÈ™]È\œ›ÜŠ	Õ\È\È›İH[Û™^H[İ™\È˜XÚİ\‰ÊNÂˆÛÛœİÚYÛ˜]\™\ÈH™]ÈÙ]
-İ]K˜[œØXİ[ÛœË›X\
-Oˆ	İ™]__	İ™\ØÜš\[Û‹ÓİÙ\Ø\ÙJ
-__	İ˜[[İ[_	İ\_X
-JNÈ]YYHÂˆ›Üˆ
-ÛÛœİ˜[œØXİ[ÛˆÙˆ˜XÚİ\˜[œØXİ[ÛœÊHÂˆYˆ
-]˜[œØXİ[Ûˆ\[Ùˆ˜[œØXİ[Û‹™]HOOH	Üİš[™ÉÈ\[Ùˆ˜[œØXİ[Û‹™\ØÜš\[ÛˆOOH	Üİš[™ÉÈS[X™\‹š\Ñš[š]J[X™\Š˜[œØXİ[Û‹˜[[İ[
-JHVÉÚ[˜ÛÛYIË	Ù^[œÙI×Kš[˜ÛY\Ê˜[œØXİ[Û‹\JH\[Ùˆ˜[œØXİ[Û‹˜Ø]YÛÜHOOH	Üİš[™ÉÊHÛÛ[YNÂˆÛÛœİÚYÛ˜]\™HH	İ˜[œØXİ[Û‹™]__	İ˜[œØXİ[Û‹™\ØÜš\[Û‹ÓİÙ\Ø\ÙJ
-__	İ˜[œØXİ[Û‹˜[[İ[_	İ˜[œØXİ[Û‹\_XÂˆYˆ
-ÚYÛ˜]\™\Ëš\ÊÚYÛ˜]\™JJHÛÛ[YNÂˆÚYÛ˜]\™\Ë˜Y
-ÚYÛ˜]\™JNÈİ]K˜[œØXİ[ÛœËœ\Ú
-˜[œØXİ[ÛŠNÈYY
-ÊÎÂˆBˆ›Üˆ
-ÛÛœİİ\İÛHÙˆ\œ˜^Kš\Ğ\œ˜^J˜XÚİ\˜İ\İÛPØ]YÛÜšY\ÊHÈ˜XÚİ\˜İ\İÛPØ]YÛÜšY\Èˆ×JHÂˆYˆ
-Xİ\İÛH\[Ùˆİ\İÛKšYOOH	Üİš[™ÉÈ\[Ùˆİ\İÛK›˜[YHOOH	Üİš[™ÉÈØ]YÛÜšY\ËœÛÛYJØ]YÛÜHOˆØ]YÛÜKšYOOHİ\İÛKšY
-JHÛÛ[YNÂˆÛÛœİ™\İÜ™YHÈYˆİ\İÛKšY˜[YNˆİ\İÛK›˜[YKÛÛÜˆİ\İÛK˜ÛÛÜˆØ]YÛÜPÛÛÜœÖÜİ]K˜İ\İÛPØ]YÛÜšY\Ë›[™İ	HØ]YÛÜPÛÛÜœË›[™İKXÛÛˆ	İYÉÈNÂˆØ]YÛÜšY\Ëœ\Ú
-™\İÜ™Y
-NÈİ]K˜İ\İÛPØ]YÛÜšY\Ëœ\Ú
-™\İÜ™Y
-NÂˆBˆİ]K›Y\˜Ú[[\ÈHÈ‹‹Š˜XÚİ\›Y\˜Ú[[\ÈßJK‹‹œİ]K›Y\˜Ú[[\ÈNÂˆ›Üˆ
-ÛÛœİš[T™XÛÜ™Ùˆ\œ˜^Kš\Ğ\œ˜^J˜XÚİ\™š[\ÊHÈ˜XÚİ\™š[\Èˆ×JHYˆ
-š[T™XÛÜ™ËšY	‰ˆ\İ]K™š[\ËœÛÛYJ][HOˆ][KšYOOHš[T™XÛÜ™šY
-JHİ]K™š[\Ëœ\Ú
-š[T™XÛÜ™
-NÂˆİ]Kš[\ÜYÛİ\˜Ù\ÈHË‹‹›™]ÈÙ]
-Ë‹‹œİ]Kš[\ÜYÛİ\˜Ù\Ë‹‹Š˜XÚİ\š[\ÜYÛİ\˜Ù\È×JWJWNÂˆİ]Kœ™[[İ™YÛİ\˜Ù\ÈHË‹‹›™]ÈÙ]
-Ë‹‹œİ]Kœ™[[İ™YÛİ\˜Ù\Ë‹‹Š˜XÚİ\œ™[[İ™YÛİ\˜Ù\È×JWJWNÂˆÛÛœİ]\İ[ÛHİ]K˜[œØXİ[ÛœË›X\
-Oˆ™]KœÛXÙJÊJKœÛÜ
-
-K˜]
-LJNÂˆYˆ
-]\İ[Û
-HÈİ™\šY]Ó[Û˜[YHH]\İ[ÛÈØ[[™\“[Û˜[YHH]\İ[ÛÈÙ[XİY^HH	Û]\İ[ÛKLXÈBˆØ]™J
-NÈ™[™\[
-
-NÈØ\İ
-	ØYYH˜[œØXİ[ÛœÈ™\İÜ™Y˜
-NÂˆHØ]Ú
-\œ›ÜŠHÈØ\İ
-\œ›Ü‹›Y\ÜØYÙH	ĞÛİ[›İ™\İÜ™H]˜XÚİ\‰ÊNÈBˆ˜XÚİ\š[R[œ]˜[YHH	ÉÎÂˆJNÂˆ[˜İ[Ûˆ™[™\[
-
-HÈ™[™\“İ™\šY]Ê
-NÈ™[™\Ø[[™\Š
-NÈ™[™\‘š[\Ê
-NÈ™[™\Ø]YÛÜPÚ\Ê
-NÈBˆ™[™\[
-
-NÂŸJJ
-NÂ
+  function parseCSV(text) {
+    const rows = []; let row = [], field = '', quoted = false;
+    for (let i = 0; i < text.length; i++) {
+      const ch = text[i];
+      if (quoted) { if (ch === '"' && text[i + 1] === '"') { field += '"'; i++; } else if (ch === '"') quoted = false; else field += ch; }
+      else if (ch === '"') quoted = true;
+      else if (ch === ',') { row.push(field); field = ''; }
+      else if (ch === '\n' || ch === '\r') { if (ch === '\r' && text[i + 1] === '\n') i++; row.push(field); if (row.some(x => x.trim())) rows.push(row); row = []; field = ''; }
+      else field += ch;
+    }
+    row.push(field); if (row.some(x => x.trim())) rows.push(row);
+    return rows;
+  }
+  const normalizeHeader = s => s.trim().toLowerCase().replace(/[\s_\-()ï¼ˆï¼‰]/g, '');
+  function parseAmount(value) {
+    const raw = String(value || '').trim(); const negativeParens = /^\(.*\)$/.test(raw);
+    const number = Number(raw.replace(/MYR|RM/gi, '').replace(/[,$NTWDï¿¥Â¥å…ƒ\s]/gi, '').replace(/[()]/g, ''));
+    return Number.isFinite(number) ? (negativeParens ? -number : number) : 0;
+  }
+  function parseDate(value) {
+    let s = String(value || '').trim().replace(/[å¹´æœˆ]/g, '/').replace(/[æ—¥.]/g, '').replace(/-/g, '/');
+    const m = s.match(/^(\d{2,4})\/(\d{1,2})\/(\d{1,2})/);
+    if (!m) return '';
+    let y = Number(m[1]); const month = Number(m[2]), day = Number(m[3]);
+    if (y < 100) y += y >= 70 ? 1900 : 2000;
+    if (y < 1911) y += 1911;
+    const date = new Date(y, month - 1, day);
+    return date.getMonth() === month - 1 && date.getDate() === day ? `${y}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}` : '';
+  }
+  const normalizeMerchantKey = value => String(value || '').normalize('NFKC').toLowerCase().replace(/\b[a-f0-9]{8,}\b/gi, ' ').replace(/\b\d{6,}\b/g, ' ').replace(/[^\p{L}\p{N}]+/gu, ' ').replace(/\s+/g, ' ').trim();
+  function guessCategory(description, type, merchantName = '') {
+    const name = String(description).toLowerCase().replace(/\s+/g, ' ').trim();
+    const learned = state.merchantRules[normalizeMerchantKey(merchantName)] || state.merchantRules[name]; if (learned) return learned;
+    if (/tngdmy|touch\s*'?n?\s*go|touchngo/.test(name)) return 'touchngo';
+    for (const [category, words] of Object.entries(merchantSeeds)) if (words.some(word => name.includes(word))) return category;
+    return 'other';
+  }
+  function mapRows(rows) {
+    const normalized = rows.map(r => r.map(normalizeHeader));
+    const known = /date|æ—¥æœŸ|äº¤æ˜“æ—¥|transactiondate|postingdate|äº¤æ˜“æ—¥æœŸ|tarikh/;
+    let headerIndex = normalized.findIndex(r => r.some(c => known.test(c)) && r.some(c => /amount|é‡‘é¡|æ”¯å‡º|å­˜å…¥|debit|credit|withdrawal|deposit|pengeluaran|simpanan|æè¿°|æ‘˜è¦|å•†åº—|merchant/.test(c)));
+    if (headerIndex < 0 && rows.length && rows[0].length >= 3 && parseDate(rows[0][0])) headerIndex = -1;
+    else if (headerIndex < 0) throw new Error('Could not find a header row. Add columns for date, description and amount.');
+    const headers = headerIndex < 0 ? ['date', 'description', 'amount'] : normalized[headerIndex];
+    const dateCol = headers.findIndex(h => /date|æ—¥æœŸ|äº¤æ˜“æ—¥|tarikh/.test(h));
+    let descriptionCol = headers.findIndex(h => /description|merchant|payee|å•†åº—|æ‘˜è¦|èªªæ˜|äº¤æ˜“èªªæ˜|äº¤æ˜“å•†åº—|perkara/.test(h));
+    const amountCol = headers.findIndex(h => /amount|é‡‘é¡/.test(h));
+    const debitCol = headers.findIndex(h => /debit|withdrawal|æ”¯å‡º|æ‰£æ¬¾|pengeluaran/.test(h));
+    const creditCol = headers.findIndex(h => /credit|deposit|å­˜å…¥|å­˜æ¬¾|æ”¶å…¥|simpanan/.test(h));
+    const detailsCol = headers.findIndex(h => /additionaldetails|details|keterangan|butirbutir|butirtambahan/.test(h));
+    const referenceCol = headers.findIndex(h => /refno|referenceno|chequeref|rujukan/.test(h));
+    if (dateCol < 0 || (amountCol < 0 && debitCol < 0 && creditCol < 0)) throw new Error('Please include a date and an amount column (or debit and credit columns).');
+    if (descriptionCol < 0) descriptionCol = headers.findIndex((_, i) => i !== dateCol && i !== amountCol && i !== debitCol && i !== creditCol && i !== detailsCol && i !== referenceCol);
+    if (descriptionCol < 0) throw new Error('Could not find a description or merchant column.');
+    const data = rows.slice(headerIndex + 1).map((r, i) => {
+      const date = parseDate(r[dateCol]); const baseDescription = (r[descriptionCol] || '').trim();
+      const details = String(r[detailsCol] || '').replace(/\bQR Payment\b/gi, '').replace(/\bFund Transfer\b/gi, '').replace(/\s+/g, ' ').trim();
+      const reference = String(r[referenceCol] || '').trim();
+      let amount, type;
+      if (debitCol >= 0 || creditCol >= 0) { const debit = Math.abs(parseAmount(r[debitCol])); const credit = Math.abs(parseAmount(r[creditCol])); if (debit > 0) { amount = debit; type = 'expense'; } else if (credit > 0) { amount = credit; type = 'income'; } else return null; }
+      else { const raw = parseAmount(r[amountCol]); if (!raw) return null; amount = Math.abs(raw); type = raw < 0 ? 'expense' : 'income'; }
+      if (!date || (!baseDescription && !details)) return null;
+      const description = /tngdmy/i.test(reference) ? "Touch 'n Go transfer" : details || baseDescription;
+      const merchantName = details || baseDescription;
+      const merchantKey = normalizeMerchantKey(merchantName);
+      const category = guessCategory(`${baseDescription} ${details} ${reference}`, type, merchantName);
+      return { id: `import-${i}-${Date.now()}`, date, description, amount, type, category, _originalCategory: category, _merchantKey: merchantKey, createdAt: Date.now(), _confidence: category === 'other' ? 'Please choose' : 'Suggested' };
+    }).filter(Boolean);
+    if (!data.length) throw new Error('We couldnâ€™t find any usable transactions. Check that the dates and amounts are filled in.');
+    return data;
+  }
+  const fileInput = document.getElementById('statement-file');
+  const uploadCard = document.querySelector('.upload-card');
+  uploadCard.addEventListener('dragover', event => { event.preventDefault(); uploadCard.classList.add('drag-over'); });
+  uploadCard.addEventListener('dragleave', event => { if (!uploadCard.contains(event.relatedTarget)) uploadCard.classList.remove('drag-over'); });
+  uploadCard.addEventListener('drop', event => { event.preventDefault(); uploadCard.classList.remove('drag-over'); const file = event.dataTransfer.files?.[0]; if (file) handleStatementFile(file); });
+  fileInput.addEventListener('change', async () => {
+    const file = fileInput.files?.[0]; if (!file) return;
+    await handleStatementFile(file);
+    fileInput.value = '';
+  });
+  async function handleStatementFile(file) {
+    if (!/\.(csv|txt)$/i.test(file.name)) { toast('Please choose a CSV or TXT file.'); return; }
+    try { const contents = await file.text(); pendingFileName = file.name; pendingImport = mapRows(parseCSV(contents.replace(/^\uFEFF/, ''))); renderReview(file.name); document.getElementById('review-area').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    catch (error) { toast(error.message || 'Could not read that file.'); }
+  }
+  let pendingImport = []; let pendingFileName = '';
+  const categoryDialog = document.getElementById('category-dialog');
+  document.getElementById('new-category-button').addEventListener('click', () => { document.querySelector('#category-form [name="name"]').value = ''; categoryDialog.showModal(); });
+  document.querySelectorAll('[data-close-category]').forEach(button => button.addEventListener('click', () => categoryDialog.close()));
+  categoryDialog.addEventListener('click', event => { if (event.target === categoryDialog) categoryDialog.close(); });
+  document.getElementById('category-form').addEventListener('submit', event => {
+    event.preventDefault();
+    const name = new FormData(event.currentTarget).get('name').trim();
+    if (!name) { toast('Enter a category name.'); return; }
+    if (categories.some(category => category.name.toLowerCase() === name.toLowerCase())) { toast('That category already exists.'); return; }
+    const base = `custom-${name.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`;
+    let id = base === 'custom-' ? `custom-${crypto.randomUUID()}` : base; let suffix = 2;
+    while (categories.some(category => category.id === id)) id = `${base}-${suffix++}`;
+    const custom = { id, name, color: categoryColors[state.customCategories.length % categoryColors.length], icon: 'tag' };
+    categories.push(custom); state.customCategories.push(custom); save(); categoryDialog.close(); event.currentTarget.reset(); renderCategoryChips(); renderFiles();
+    if (pendingImport.length) renderReview(pendingFileName);
+    toast(`â€œ${name}â€ added.`);
+  });
+  function renderCategoryChips() {
+    document.getElementById('category-chip-list').innerHTML = categories.map(category => `<span class="category-chip" style="--chip-color:${category.color}"><i></i>${esc(category.name)}</span>`).join('');
+  }
+  function renderFiles() {
+    const container = document.getElementById('uploaded-files-list');
+    if (!state.files.length) { container.innerHTML = '<p class="file-empty">No imported files.</p>'; return; }
+    const files = [...state.files].sort((a, b) => (b.importedAt || 0) - (a.importedAt || 0));
+    container.innerHTML = files.map(file => {
+      const linked = state.transactions.filter(t => t.source === file.source || t.source === file.id);
+      const incoming = sumAmount(linked.filter(t => t.type === 'income'));
+      const outgoing = sumAmount(linked.filter(t => t.type === 'expense'));
+      return `<div class="file-row"><div class="file-summary"><span class="file-icon">${esc(file.kind || 'CSV')}</span><div class="file-meta"><b>${esc(file.name)}</b><span>${esc(file.period || 'Statement')} Â· ${linked.length} transactions</span></div><button class="remove-file" data-remove-file="${esc(file.id)}" aria-label="Remove ${esc(file.name)}">Remove</button></div><details class="file-details"><summary>View transactions <span>+${money(incoming)} in Â· âˆ’${money(outgoing)} out</span></summary><div class="file-table-wrap"><table class="review-table"><thead><tr><th>Date</th><th>Description</th><th>Amount</th><th>Category</th></tr></thead><tbody>${txSort(linked).map(t => `<tr><td>${esc(t.date)}</td><td>${esc(t.description)}</td><td>${t.type === 'income' ? '+' : 'âˆ’'}${money(t.amount)}</td><td><select data-file-transaction-id="${esc(t.id)}" aria-label="Category for ${esc(t.description)}">${makeCategoryOptions(t.category)}</select></td></tr>`).join('')}</tbody></table></div></details></div>`;
+    }).join('');
+    container.querySelectorAll('[data-file-transaction-id]').forEach(select => select.addEventListener('change', () => {
+      const transaction = state.transactions.find(t => t.id === select.dataset.fileTransactionId);
+      if (!transaction) return;
+      transaction.category = select.value;
+      const key = transaction.merchantKey || normalizeMerchantKey(transaction.description);
+      if (key) state.merchantRules[key] = transaction.category;
+      save(); renderOverview(); renderCalendar();
+    }));
+    container.querySelectorAll('[data-remove-file]').forEach(button => button.addEventListener('click', () => {
+      const file = state.files.find(item => item.id === button.dataset.removeFile);
+      if (!file) return;
+      const linked = state.transactions.filter(t => t.source === file.source || t.source === file.id).length;
+      if (!window.confirm(`Remove â€œ${file.name}â€ and its ${linked} transactions?`)) return;
+      const source = file.source || file.id;
+      state.transactions = state.transactions.filter(t => t.source !== source && t.source !== file.id);
+      state.files = state.files.filter(item => item.id !== file.id);
+      if (!state.removedSources.includes(source)) state.removedSources.push(source);
+      save(); renderAll(); toast('File and transactions removed.');
+    }));
+  }
+  function renderReview(fileName) {
+    const area = document.getElementById('review-area'); area.hidden = false;
+    area.dataset.filename = fileName;
+    area.innerHTML = `<div class="review-header"><div><h3>Review ${pendingImport.length} transactions</h3><span class="step-badge">${esc(fileName)}</span></div><button class="text-button" id="new-category-from-review">+ New category</button></div><p class="section-subtitle" style="margin:0 0 12px">Change any category before saving.</p><div class="review-table-wrap"><table class="review-table"><thead><tr><th>Date</th><th>Description</th><th>Amount</th><th>Category</th></tr></thead><tbody>${pendingImport.map((t, i) => `<tr><td>${esc(t.date)}</td><td><b>${esc(t.description)}</b></td><td>${t.type === 'income' ? '+' : 'âˆ’'}${money(t.amount)}</td><td><select data-review-index="${i}" aria-label="Category for ${esc(t.description)}">${makeCategoryOptions(t.category)}</select></td></tr>`).join('')}</tbody></table></div><div class="review-actions"><button class="button button-light" id="cancel-import">Cancel</button><button class="button button-dark" id="confirm-import">Save ${pendingImport.length} transactions</button></div>`;
+    document.getElementById('new-category-from-review').addEventListener('click', () => categoryDialog.showModal());
+    area.querySelectorAll('[data-review-index]').forEach(select => select.addEventListener('change', () => { pendingImport[Number(select.dataset.reviewIndex)].category = select.value; pendingImport[Number(select.dataset.reviewIndex)]._confidence = 'Checked by you'; }));
+    document.getElementById('cancel-import').addEventListener('click', () => { pendingImport = []; pendingFileName = ''; area.hidden = true; area.innerHTML = ''; });
+    document.getElementById('confirm-import').addEventListener('click', () => {
+      const known = new Set(state.transactions.map(t => `${t.date}|${t.description.toLowerCase()}|${t.amount}|${t.type}`)); let added = 0, skipped = 0; const fileId = crypto.randomUUID(); const createdAt = Date.now();
+      const period = [...new Set(pendingImport.map(t => t.date.slice(0, 7)))].sort().join(', ');
+      pendingImport.forEach(t => { const key = `${t.date}|${t.description.toLowerCase()}|${t.amount}|${t.type}`; if (known.has(key)) { skipped++; return; } known.add(key); if (t.category !== t._originalCategory) state.merchantRules[t._merchantKey || normalizeMerchantKey(t.description)] = t.category; state.transactions.push({ id: crypto.randomUUID(), source: fileId, merchantKey: t._merchantKey, date: t.date, description: t.description, amount: t.amount, type: t.type, category: t.category, createdAt }); added++; });
+      if (added) state.files.push({ id: fileId, source: fileId, name: pendingFileName || fileName, kind: (pendingFileName || fileName).split('.').pop().toUpperCase(), period: period || 'Statement', importedAt: createdAt, transactionCount: added });
+      save(); pendingImport = []; pendingFileName = ''; area.hidden = true; area.innerHTML = ''; renderAll(); toast(`${added} transactions saved${skipped ? ` Â· ${skipped} duplicates skipped` : ''}.`);
+    });
+  }
+  let deferredInstallPrompt = null;
+  const installButton = document.getElementById('install-app');
+  const alreadyInstalled = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+  if (alreadyInstalled) installButton.hidden = true;
+  window.addEventListener('beforeinstallprompt', event => { event.preventDefault(); deferredInstallPrompt = event; installButton.hidden = false; });
+  window.addEventListener('appinstalled', () => { installButton.hidden = true; deferredInstallPrompt = null; toast('App installed.'); });
+  installButton.addEventListener('click', async () => {
+    const secureOrigin = location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+    if (!secureOrigin) { toast('Host this app at an HTTPS address before installing it.'); return; }
+    if (deferredInstallPrompt) {
+      await deferredInstallPrompt.prompt();
+      const choice = await deferredInstallPrompt.userChoice;
+      if (choice.outcome === 'accepted') installButton.hidden = true;
+      deferredInstallPrompt = null;
+      return;
+    }
+    const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
+    toast(ios ? 'Tap Share, then Add to Home Screen.' : 'Open your browser menu and choose Install app or Add to Home Screen.');
+  });
+  document.getElementById('backup-data').addEventListener('click', () => {
+    const backup = { format: 'money-moves-backup', version: 1, exportedAt: new Date().toISOString(), transactions: state.transactions, customCategories: state.customCategories, merchantRules: state.merchantRules, files: state.files, importedSources: state.importedSources, removedSources: state.removedSources };
+    const url = URL.createObjectURL(new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' }));
+    const link = document.createElement('a'); link.href = url; link.download = `money-moves-backup-${todayISO()}.json`; link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
+  const backupFileInput = document.getElementById('backup-file');
+  document.getElementById('restore-data').addEventListener('click', () => backupFileInput.click());
+  backupFileInput.addEventListener('change', async () => {
+    const file = backupFileInput.files?.[0]; if (!file) return;
+    try {
+      const backup = JSON.parse(await file.text());
+      if (backup.format !== 'money-moves-backup' || !Array.isArray(backup.transactions)) throw new Error('This is not a Money Moves backup.');
+      const signatures = new Set(state.transactions.map(t => `${t.date}|${t.description.toLowerCase()}|${t.amount}|${t.type}`)); let added = 0;
+      for (const transaction of backup.transactions) {
+        if (!transaction || typeof transaction.date !== 'string' || typeof transaction.description !== 'string' || !Number.isFinite(Number(transaction.amount)) || !['income', 'expense'].includes(transaction.type) || typeof transaction.category !== 'string') continue;
+        const signature = `${transaction.date}|${transaction.description.toLowerCase()}|${transaction.amount}|${transaction.type}`;
+        if (signatures.has(signature)) continue;
+        signatures.add(signature); state.transactions.push(transaction); added++;
+      }
+      for (const custom of Array.isArray(backup.customCategories) ? backup.customCategories : []) {
+        if (!custom || typeof custom.id !== 'string' || typeof custom.name !== 'string' || categories.some(category => category.id === custom.id)) continue;
+        const restored = { id: custom.id, name: custom.name, color: custom.color || categoryColors[state.customCategories.length % categoryColors.length], icon: 'tag' };
+        categories.push(restored); state.customCategories.push(restored);
+      }
+      state.merchantRules = { ...(backup.merchantRules || {}), ...state.merchantRules };
+      for (const fileRecord of Array.isArray(backup.files) ? backup.files : []) if (fileRecord?.id && !state.files.some(item => item.id === fileRecord.id)) state.files.push(fileRecord);
+      state.importedSources = [...new Set([...state.importedSources, ...(backup.importedSources || [])])];
+      state.removedSources = [...new Set([...state.removedSources, ...(backup.removedSources || [])])];
+      const latestMonth = state.transactions.map(t => t.date.slice(0, 7)).sort().at(-1);
+      if (latestMonth) { overviewMonth.value = latestMonth; calendarMonth.value = latestMonth; selectedDay = `${latestMonth}-01`; }
+      save(); renderAll(); toast(`${added} transactions restored.`);
+    } catch (error) { toast(error.message || 'Could not restore that backup.'); }
+    backupFileInput.value = '';
+  });
+  function renderAll() { renderOverview(); renderCalendar(); renderFiles(); renderCategoryChips(); }
+  renderAll();
+})();
